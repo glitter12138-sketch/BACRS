@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/requirements.txt
+!/train.py
+!/test.py
+!/bacrs_training/
+!/bacrs_training/__init__.py
+!/bacrs_training/data.py
+!/bacrs_training/objective.py
+!/bacrs_training/runtime.py
+!/bacrs_training/training.py
