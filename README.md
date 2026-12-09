@@ -1,24 +1,40 @@
 # BACRS
 
-Training and evaluation tools for five-class leukocyte classification.
+BACRS trains a SwinIR–FlexiViT leukocyte classifier with two auxiliary readouts. The entrance readout corrects the bicubic reference scores, and the middle readout refines the entrance prediction. Inference uses the restoration network and final classifier.
 
-## Setup
+## Environment and initialization
 
-Use Python 3.10 or later and run `python -m pip install -r requirements.txt`.
-Supply separate training and test CSVs with columns `path,label`. Image paths are relative to the CSV. Labels are `NEU`, `LYM`, `BAS`, `MON`, and `EOS`. For three-fold reference training, add a `group` column or an assigned `fold` (0–2). Optional columns are `id` for prediction output and `cache_index` for the training view schedule.
+Use Python 3.10 or later. Install the training dependencies with `python -m pip install -r requirements.txt`. The study used PyTorch 2.7.1, torchvision 0.22.1 and timm 1.0.22. The model constructor is `bacrs_model:build`. SwinIR is included under its [Apache 2.0 license](SwinIR_LICENSE).
 
-## Model interface
+Download the [FlexiViT-small ImageNet-1K weights](https://huggingface.co/timm/flexivit_small.600ep_in1k) and the [fourfold lightweight SwinIR-S DIV2K weights](https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/002_lightweightSR_DIV2K_s64w8_SwinIR-S_x4.pth). The relative filenames in `initialization.json` are `weights/FlexiViT-small.safetensors` and `weights/SwinIR-S_x4.pth`. The FlexiViT file is the upstream `model.safetensors`. A trained classifier checkpoint contains the parameters needed for testing and single-cell inference.
 
-Pass an importable factory such as `my_model:build`. It receives a dictionary with `method`, `seed`, and `stage` (`train` or `test`) and returns a PyTorch module. Use `--model-config settings.json` for factory-specific settings, including initialization weights.
+## Images and partitions
 
-The module takes RGB tensors of shape `[B, 3, 56, 56]` and returns a dictionary with `logits` in the label order above. SwinIR training also uses `sr` at 224 × 224. With `auxiliary=True`, BACRS reads `rA` and `rB`. DTS reads `dts_logits` of shape `[12, B, 5]`. Use the module names `sr`, `vit`, and `aux_heads` for optimizer groups. Testing builds the corresponding `swinir-vit` or `bicubic-vit` frontend.
+Use `splits/raabin.csv` with the double-labeled crops from [Raabin Health Data](https://raabindata.com/) and cite [Kouzehkanan et al.](https://doi.org/10.1038/s41598-021-04426-x). Each row identifies one crop, its class and partition. The training rows also specify the held-out reference fold. The five seeds share these assignments. For the in-house images and corresponding manifest, contact Ruining Huang at hrn@hit.edu.cn. PBC images are available from [Mendeley Data](https://doi.org/10.17632/snkd93bnjr.1). Obtain the upstream partitions under the [WBCAtt terms](https://rose1.ntu.edu.sg/dataset/WBCAtt/) and request the study manifest from the corresponding author subject to those terms. Portions of the research used the WBCAtt annotations made available by the ROSE Lab at Nanyang Technological University, Singapore.
 
-## Run
+The example uses Raabin-WBC and training seed 42. Place the authorized images in `images/raabin` and run each command from the directory containing `bacrs_train_infer.py`. The bind command retains the manifest row order and writes relative image names for local use.
 
-```bash
-python train.py oof --factory my_model:build --train train.csv --seed 42 --output runs/oof.npz
-python train.py fit --factory my_model:build --train train.csv --seed 42 --method bacrs --oof-cache runs/oof.npz --output runs/bacrs.pt
-python test.py --factory my_model:build --test test.csv --checkpoint runs/bacrs.pt --metrics runs/metrics.json --predictions runs/predictions.csv
+```sh
+python bacrs_train_infer.py bind --dataset raabin --split-file splits/raabin.csv --images images/raabin --out lists/raabin
+python bacrs_train_infer.py oof --dataset raabin --train lists/raabin/train.csv --seed 42 --output runs/raabin_42_oof.npz
+python bacrs_train_infer.py fit --dataset raabin --train lists/raabin/train.csv --seed 42 --method bacrs --oof-cache runs/raabin_42_oof.npz --output runs/raabin_42_bacrs.pt
+python bacrs_train_infer.py test --dataset raabin --test lists/raabin/Test-A.csv --checkpoint runs/raabin_42_bacrs.pt --metrics runs/raabin_42_metrics.json
+python bacrs_train_infer.py infer --dataset raabin --image example_cell.png --input crop --checkpoint runs/raabin_42_bacrs.pt
 ```
 
-Training defaults to 30 epochs. Testing reports clean and blurred scores, their equal-weight mean, per-class metrics, and confusion matrices. Run `python train.py fit --help` for the comparison methods and time-budget option.
+The in-house evaluation split is `dev`. PBC uses `val` and `test`. For PBC, fit reads `val.csv` beside the training CSV, or accepts `--val` explicitly. The epoch-30 checkpoint is evaluated on the test cells. Testing reports separate clean and blurred scores and their equal-weight mean. Probabilities are reported in NEU, LYM, MON, EOS, BAS order.
+
+## Training objectives
+
+The seed values are 42, 437, 20261021, 3407 and 20261121. Use a separate reference cache for each dataset and training seed.
+
+| Methods for `fit --method` | Inputs |
+| --- | --- |
+| `bacrs`, `par`, `clark`, `bicubic-bacrs`, `frozen-bacrs` | Training manifest and the corresponding out-of-fold cache |
+| `swinir-vit`, `bicubic-vit`, `ds`, `ser`, `dts-adapted`, `focal-ds` | Training manifest |
+
+For Clark fusion, the reference probabilities are smoothed with ε = 0.1 before their centered log scores are added to the final logits during training. Inference uses the final logits alone. Focal DS applies a focusing exponent of 2 to the final and two auxiliary classification losses. The BACRS sensitivity settings are selected with `--epsilon`, `--middle-depth` and `--lambda-max`. `additional_training_settings.csv` gives the settings for each of the 95 supplementary fits. `study_settings.json` lists the common training settings and native class orders.
+
+## Results
+
+The training fold counts for the three datasets are in [splits/fold_counts.csv](splits/fold_counts.csv). To analyze the supplementary results, place the article's CSV tables in one directory and run `python analysis/analyze_results.py --data-dir results --section primary`, substituting that directory for `results`. Install Matplotlib to draw Figures 6 and 7 with `python analysis/plot_pbc.py --data-dir results --output-dir figures`. Analysis requires Python 3.10 or later and NumPy.

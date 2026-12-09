@@ -1,6 +1,5 @@
 """Runtime configuration, model factories and result files."""
 
-import hashlib
 import importlib
 import json
 import os
@@ -75,8 +74,8 @@ def model_provider(spec, config_path):
     return build
 
 
-def manifest_digest(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+def cache_row_keys(rows):
+    return [(r.name, str(r.index), str(r.label), str(r.fold), r.group) for r in rows]
 
 
 @contextmanager

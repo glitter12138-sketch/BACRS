@@ -1,0 +1,95 @@
+{
+  "seeds": [
+    42,
+    437,
+    20261021,
+    3407,
+    20261121
+  ],
+  "input": {
+    "low_resolution_px": [
+      56,
+      56
+    ],
+    "reconstruction_grid_px": [
+      224,
+      224
+    ],
+    "gaussian_blur_kernel_px": 5,
+    "gaussian_sigma_lr_px": 0.6,
+    "gaussian_padding": "reflect"
+  },
+  "architecture": {
+    "restorer": "SwinIR-S, x4 lightweight DIV2K",
+    "encoder": "FlexiViT-small, 600ep ImageNet-1K",
+    "patch_size": 16,
+    "block_count": 12,
+    "readout_B_depth": 6,
+    "logit_class_order_by_dataset": {
+      "raabin": [
+        "NEU",
+        "LYM",
+        "BAS",
+        "MON",
+        "EOS"
+      ],
+      "inhouse": [
+        "NEU",
+        "LYM",
+        "BAS",
+        "MON",
+        "EOS"
+      ],
+      "pbc": [
+        "NEU",
+        "LYM",
+        "MON",
+        "EOS",
+        "BAS"
+      ]
+    }
+  },
+  "training": {
+    "epochs": 30,
+    "batch_per_microstep": 16,
+    "gradient_accumulation": 2,
+    "optimizer": "AdamW",
+    "learning_rate": {
+      "restorer": 1e-05,
+      "encoder": 2e-05,
+      "heads": 0.001
+    },
+    "weight_decay": 0.05,
+    "grad_clip_norm": 1,
+    "warmup_epochs": 3,
+    "final_lr_fraction": 0.1,
+    "reference_folds": 3,
+    "reference_epochs": 30,
+    "epsilon": 0.1,
+    "lambda_max": 0.1,
+    "precision": "bfloat16"
+  },
+  "evaluation": {
+    "epoch": 30,
+    "precision": "float32",
+    "conditions": [
+      "clean",
+      "blur"
+    ],
+    "condition_weights": [
+      0.5,
+      0.5
+    ],
+    "metric": "macro-F1",
+    "primary_holm_family_size": 3,
+    "component_holm_family_size": 12,
+    "sensitivity_holm_family_size": 10,
+    "report_class_order": [
+      "NEU",
+      "LYM",
+      "MON",
+      "EOS",
+      "BAS"
+    ]
+  }
+}

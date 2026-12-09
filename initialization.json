@@ -1,0 +1,5 @@
+{
+  "vit_weights": "weights/FlexiViT-small.safetensors",
+  "sr_weights": "weights/SwinIR-S_x4.pth",
+  "module_seed": 20261106
+}

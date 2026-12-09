@@ -2,12 +2,11 @@
 
 import csv
 from dataclasses import dataclass
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 
 import numpy as np
 import torch
 from PIL import Image
-from sklearn.model_selection import StratifiedGroupKFold
 from torch.nn import functional as F
 
 
@@ -36,8 +35,8 @@ def read_manifest(path):
         for position, row in enumerate(reader):
             try:
                 filename = row["path"].strip()
-                if not filename:
-                    raise ValueError("Missing image path")
+                if not filename or Path(filename).is_absolute() or PureWindowsPath(filename).anchor:
+                    raise ValueError("Use an image path relative to the CSV")
                 label = CLASSES.index(row["label"].strip().upper())
                 index = int(row.get("cache_index") or position)
                 fold = int(row["fold"]) if row.get("fold") else None
@@ -66,6 +65,7 @@ def reference_folds(rows, seed):
         if not all(groups) or len(set(groups)) < 3:
             raise ValueError("Supply at least three groups or a complete fold column")
         labels = [row.label for row in rows]
+        from sklearn.model_selection import StratifiedGroupKFold
         splitter = StratifiedGroupKFold(n_splits=3, shuffle=True, random_state=seed)
         folds = np.full(len(rows), -1, dtype=np.int64)
         for fold, (_, held) in enumerate(splitter.split(np.zeros(len(rows)), labels, groups)):

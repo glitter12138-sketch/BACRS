@@ -8,7 +8,7 @@ import torch
 
 from bacrs_training.data import CLASSES, read_manifest, read_rgb
 from bacrs_training.runtime import (CONDITIONS, NEEDS_OOF, atomic_file, device_for,
-                                    main_method, manifest_digest, model_provider, positive_integer)
+                                    main_method, cache_row_keys, model_provider, positive_integer)
 from bacrs_training.training import build_oof, fit, read_oof
 
 
@@ -16,7 +16,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument("--train", type=Path, required=True, help="Training CSV")
-    common.add_argument("--factory", required=True, help="External model factory, module:callable")
+    common.add_argument("--factory", default="bacrs_model:build", help="Model factory, module:callable")
     common.add_argument("--model-config", type=Path, help="JSON settings for the factory")
     common.add_argument("--output", type=Path, required=True)
     common.add_argument("--seed", type=int, default=42)
@@ -44,15 +44,15 @@ def main():
     if any(path and path.resolve() == args.output.resolve() for path in inputs):
         parser.error("Choose an output path separate from the inputs")
     rows = read_manifest(args.train)
-    digest = manifest_digest(args.train)
+    row_keys = cache_row_keys(rows)
     build = model_provider(args.factory, args.model_config)
     device = device_for(args.device)
     cache = None
     if args.command == "fit" and args.oof_cache:
-        cache = read_oof(args.oof_cache, len(rows), args.seed, digest)
+        cache = read_oof(args.oof_cache, len(rows), args.seed, row_keys)
     images = [read_rgb(row) for row in rows]
     if args.command == "oof":
-        build_oof(build, rows, images, args, device, digest)
+        build_oof(build, rows, images, args, device, row_keys)
     else:
         model, stats = fit(build, args.method, range(len(rows)), rows, images, args,
                            device, cache, args.time_budget)
@@ -61,7 +61,7 @@ def main():
         with atomic_file(args.output, binary=True) as stream:
             torch.save({"model": weights, "method": args.method, "frontend": main_method(args.method),
                         "classes": list(CLASSES), "seed": args.seed, **stats}, stream)
-    print(args.output)
+    print(args.output.name)
 
 
 if __name__ == "__main__":

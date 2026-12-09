@@ -128,7 +128,7 @@ def score_fold(model, held, images, logits, device, batch_size):
                 logits[part, code, domain] = values
 
 
-def build_oof(build, rows, images, args, device, digest):
+def build_oof(build, rows, images, args, device, row_keys):
     folds = reference_folds(rows, args.fold_seed)
     logits = np.full((len(rows), 8, 2, len(CLASSES)), np.nan, dtype=np.float32)
     for fold in range(3):
@@ -140,12 +140,12 @@ def build_oof(build, rows, images, args, device, digest):
         del model
     with atomic_file(args.output, binary=True) as stream:
         np.savez(stream, logits=logits, fold=folds, seed=args.seed, classes=CLASSES,
-                 manifest_sha256=digest, reference_epochs=args.epochs)
+                 row_keys=np.asarray(row_keys, dtype=str), reference_epochs=args.epochs)
 
 
-def read_oof(path, count, seed, digest):
+def read_oof(path, count, seed, row_keys):
     with np.load(path, allow_pickle=False) as contents:
-        if (int(contents["seed"]) != seed or str(contents["manifest_sha256"]) != digest
+        if (int(contents["seed"]) != seed or not np.array_equal(contents["row_keys"], np.asarray(row_keys, dtype=str))
                 or tuple(contents["classes"].tolist()) != CLASSES):
             raise ValueError("The OOF cache must match the training CSV, seed and class order")
         scores = contents["logits"]

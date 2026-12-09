@@ -51,7 +51,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--test", type=Path, required=True, help="Evaluation CSV")
     parser.add_argument("--checkpoint", type=Path, required=True)
-    parser.add_argument("--factory", required=True, help="External model factory, module:callable")
+    parser.add_argument("--factory", default="bacrs_model:build", help="Model factory, module:callable")
     parser.add_argument("--model-config", type=Path)
     parser.add_argument("--frontend", choices=("swinir-vit", "bicubic-vit"), help="Frontend for an external checkpoint")
     parser.add_argument("--seed", type=int, help="Initialization seed for an external checkpoint")
@@ -88,7 +88,7 @@ def main():
     if args.metrics:
         with atomic_file(args.metrics) as stream:
             print(report, file=stream)
-        print(args.metrics)
+        print(args.metrics.name)
     else:
         print(report)
     if args.predictions:
@@ -101,7 +101,7 @@ def main():
                 for d, name in enumerate(CONDITIONS):
                     writer.writerow([row.name, name, CLASSES[row.label], CLASSES[predicted[i, d]],
                                      *probabilities[i, d, order].tolist()])
-        print(args.predictions)
+        print(args.predictions.name)
 
 
 if __name__ == "__main__":
