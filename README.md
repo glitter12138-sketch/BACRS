@@ -22,7 +22,7 @@ python bacrs_train_infer.py test --dataset raabin --test lists/raabin/Test-A.csv
 python bacrs_train_infer.py infer --dataset raabin --image example_cell.png --input crop --checkpoint runs/raabin_42_bacrs.pt
 ```
 
-The in-house evaluation split is `dev`. PBC uses `val` and `test`. For PBC, fit reads `val.csv` beside the training CSV, or accepts `--val` explicitly. The epoch-30 checkpoint is evaluated on the test cells. Testing reports separate clean and blurred scores and their equal-weight mean. Probabilities are reported in NEU, LYM, MON, EOS, BAS order.
+The in-house development split is `dev`. PBC uses `val` and `test`. For PBC, fit reads `val.csv` beside the training CSV, or accepts `--val` explicitly. The epoch-30 checkpoint is evaluated on the test cells. Testing reports separate clean and blurred scores and their equal-weight mean. Probabilities are reported in NEU, LYM, MON, EOS, BAS order.
 
 ## Training objectives
 
