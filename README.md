@@ -37,4 +37,19 @@ For Clark fusion, the reference probabilities are smoothed with ε = 0.1 before 
 
 ## Results
 
-The training fold counts for the three datasets are in [splits/fold_counts.csv](splits/fold_counts.csv). To analyze the supplementary results, place the article's CSV tables in one directory and run `python analysis/analyze_results.py --data-dir results --section primary`, substituting that directory for `results`. Install Matplotlib to draw Figures 6 and 7 with `python analysis/plot_pbc.py --data-dir results --output-dir figures`. Analysis requires Python 3.10 or later and NumPy.
+The [results directory](results/) contains the CSVs for Supplementary Tables S1–S13. Table S1 gives the five paired scores for ordinary training and BACRS. Table S3 gives the four other main objectives. The three-dataset reference-fold counts in Table S14 are in [splits/fold_counts.csv](splits/fold_counts.csv).
+
+From the repository root, use Python 3.10 or later with NumPy. These commands print the primary comparison, the twelve component comparisons, the additional controls and the sensitivity analysis.
+
+~~~sh
+python analysis/analyze_results.py --data-dir results --section primary
+python analysis/analyze_results.py --data-dir results --section components
+python analysis/analyze_results.py --data-dir results --section control_differences
+python analysis/analyze_results.py --data-dir results --section sensitivity_contrasts
+~~~
+
+Omit the section argument to print all result groups. To reproduce Figures 6 and 7, install Matplotlib and run the plotting script.
+
+~~~sh
+python analysis/plot_pbc.py --data-dir results --output-dir figures
+~~~

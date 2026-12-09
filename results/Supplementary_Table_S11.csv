@@ -1,0 +1,1091 @@
+source_table,dataset,method,seed,condition,true_class,pred_NEU,pred_LYM,pred_MON,pred_EOS,pred_BAS
+8,Raabin-WBC,Clark-style fusion,42,clean,NEU,2611,4,3,42,0
+8,Raabin-WBC,Clark-style fusion,42,clean,LYM,0,1024,9,1,0
+8,Raabin-WBC,Clark-style fusion,42,clean,MON,2,7,225,0,0
+8,Raabin-WBC,Clark-style fusion,42,clean,EOS,4,0,0,318,0
+8,Raabin-WBC,Clark-style fusion,42,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Clark-style fusion,42,blur,NEU,2613,4,5,38,0
+8,Raabin-WBC,Clark-style fusion,42,blur,LYM,0,1024,9,1,0
+8,Raabin-WBC,Clark-style fusion,42,blur,MON,2,9,223,0,0
+8,Raabin-WBC,Clark-style fusion,42,blur,EOS,5,0,0,317,0
+8,Raabin-WBC,Clark-style fusion,42,blur,BAS,0,0,0,0,89
+8,Raabin-WBC,Clark-style fusion,437,clean,NEU,2602,3,1,54,0
+8,Raabin-WBC,Clark-style fusion,437,clean,LYM,0,1024,9,1,0
+8,Raabin-WBC,Clark-style fusion,437,clean,MON,4,17,213,0,0
+8,Raabin-WBC,Clark-style fusion,437,clean,EOS,3,0,0,319,0
+8,Raabin-WBC,Clark-style fusion,437,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Clark-style fusion,437,blur,NEU,2606,6,1,47,0
+8,Raabin-WBC,Clark-style fusion,437,blur,LYM,0,1025,8,1,0
+8,Raabin-WBC,Clark-style fusion,437,blur,MON,4,18,212,0,0
+8,Raabin-WBC,Clark-style fusion,437,blur,EOS,3,0,0,319,0
+8,Raabin-WBC,Clark-style fusion,437,blur,BAS,0,0,0,0,89
+8,Raabin-WBC,Clark-style fusion,20261021,clean,NEU,2597,5,4,54,0
+8,Raabin-WBC,Clark-style fusion,20261021,clean,LYM,1,1019,10,4,0
+8,Raabin-WBC,Clark-style fusion,20261021,clean,MON,3,10,220,1,0
+8,Raabin-WBC,Clark-style fusion,20261021,clean,EOS,2,0,0,320,0
+8,Raabin-WBC,Clark-style fusion,20261021,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Clark-style fusion,20261021,blur,NEU,2606,4,4,46,0
+8,Raabin-WBC,Clark-style fusion,20261021,blur,LYM,1,1019,10,4,0
+8,Raabin-WBC,Clark-style fusion,20261021,blur,MON,3,12,216,2,1
+8,Raabin-WBC,Clark-style fusion,20261021,blur,EOS,2,0,0,320,0
+8,Raabin-WBC,Clark-style fusion,20261021,blur,BAS,0,0,0,0,89
+8,Raabin-WBC,Clark-style fusion,3407,clean,NEU,2580,5,2,73,0
+8,Raabin-WBC,Clark-style fusion,3407,clean,LYM,0,1020,13,1,0
+8,Raabin-WBC,Clark-style fusion,3407,clean,MON,2,15,216,0,1
+8,Raabin-WBC,Clark-style fusion,3407,clean,EOS,1,0,0,321,0
+8,Raabin-WBC,Clark-style fusion,3407,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Clark-style fusion,3407,blur,NEU,2584,5,2,69,0
+8,Raabin-WBC,Clark-style fusion,3407,blur,LYM,0,1023,10,1,0
+8,Raabin-WBC,Clark-style fusion,3407,blur,MON,2,18,213,0,1
+8,Raabin-WBC,Clark-style fusion,3407,blur,EOS,1,0,0,321,0
+8,Raabin-WBC,Clark-style fusion,3407,blur,BAS,0,0,0,0,89
+8,Raabin-WBC,Clark-style fusion,20261121,clean,NEU,2609,4,4,43,0
+8,Raabin-WBC,Clark-style fusion,20261121,clean,LYM,1,1021,11,1,0
+8,Raabin-WBC,Clark-style fusion,20261121,clean,MON,5,10,219,0,0
+8,Raabin-WBC,Clark-style fusion,20261121,clean,EOS,5,0,0,317,0
+8,Raabin-WBC,Clark-style fusion,20261121,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Clark-style fusion,20261121,blur,NEU,2614,5,3,38,0
+8,Raabin-WBC,Clark-style fusion,20261121,blur,LYM,1,1021,11,1,0
+8,Raabin-WBC,Clark-style fusion,20261121,blur,MON,7,10,217,0,0
+8,Raabin-WBC,Clark-style fusion,20261121,blur,EOS,5,0,0,317,0
+8,Raabin-WBC,Clark-style fusion,20261121,blur,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,42,clean,NEU,2600,3,2,55,0
+8,Raabin-WBC,Focal DS,42,clean,LYM,2,1023,8,1,0
+8,Raabin-WBC,Focal DS,42,clean,MON,4,10,219,0,1
+8,Raabin-WBC,Focal DS,42,clean,EOS,2,0,0,320,0
+8,Raabin-WBC,Focal DS,42,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,42,blur,NEU,2592,3,5,60,0
+8,Raabin-WBC,Focal DS,42,blur,LYM,1,1024,8,1,0
+8,Raabin-WBC,Focal DS,42,blur,MON,3,11,219,0,1
+8,Raabin-WBC,Focal DS,42,blur,EOS,3,0,0,319,0
+8,Raabin-WBC,Focal DS,42,blur,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,437,clean,NEU,2608,3,1,48,0
+8,Raabin-WBC,Focal DS,437,clean,LYM,0,1031,2,1,0
+8,Raabin-WBC,Focal DS,437,clean,MON,2,14,217,1,0
+8,Raabin-WBC,Focal DS,437,clean,EOS,2,0,0,320,0
+8,Raabin-WBC,Focal DS,437,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,437,blur,NEU,2599,4,3,54,0
+8,Raabin-WBC,Focal DS,437,blur,LYM,0,1031,2,1,0
+8,Raabin-WBC,Focal DS,437,blur,MON,2,15,217,0,0
+8,Raabin-WBC,Focal DS,437,blur,EOS,2,0,0,320,0
+8,Raabin-WBC,Focal DS,437,blur,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,20261021,clean,NEU,2604,2,4,50,0
+8,Raabin-WBC,Focal DS,20261021,clean,LYM,2,1025,6,1,0
+8,Raabin-WBC,Focal DS,20261021,clean,MON,5,12,217,0,0
+8,Raabin-WBC,Focal DS,20261021,clean,EOS,2,0,0,320,0
+8,Raabin-WBC,Focal DS,20261021,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,20261021,blur,NEU,2604,2,2,52,0
+8,Raabin-WBC,Focal DS,20261021,blur,LYM,1,1028,4,1,0
+8,Raabin-WBC,Focal DS,20261021,blur,MON,6,12,216,0,0
+8,Raabin-WBC,Focal DS,20261021,blur,EOS,2,1,0,319,0
+8,Raabin-WBC,Focal DS,20261021,blur,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,3407,clean,NEU,2616,1,2,41,0
+8,Raabin-WBC,Focal DS,3407,clean,LYM,3,1020,11,0,0
+8,Raabin-WBC,Focal DS,3407,clean,MON,7,9,218,0,0
+8,Raabin-WBC,Focal DS,3407,clean,EOS,5,1,0,316,0
+8,Raabin-WBC,Focal DS,3407,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,3407,blur,NEU,2615,1,2,42,0
+8,Raabin-WBC,Focal DS,3407,blur,LYM,3,1023,8,0,0
+8,Raabin-WBC,Focal DS,3407,blur,MON,6,4,224,0,0
+8,Raabin-WBC,Focal DS,3407,blur,EOS,6,0,0,316,0
+8,Raabin-WBC,Focal DS,3407,blur,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,20261121,clean,NEU,2591,3,3,63,0
+8,Raabin-WBC,Focal DS,20261121,clean,LYM,0,1026,7,1,0
+8,Raabin-WBC,Focal DS,20261121,clean,MON,4,9,220,0,1
+8,Raabin-WBC,Focal DS,20261121,clean,EOS,1,0,0,321,0
+8,Raabin-WBC,Focal DS,20261121,clean,BAS,0,0,0,0,89
+8,Raabin-WBC,Focal DS,20261121,blur,NEU,2601,4,3,52,0
+8,Raabin-WBC,Focal DS,20261121,blur,LYM,0,1027,6,1,0
+8,Raabin-WBC,Focal DS,20261121,blur,MON,4,12,217,0,1
+8,Raabin-WBC,Focal DS,20261121,blur,EOS,2,0,0,320,0
+8,Raabin-WBC,Focal DS,20261121,blur,BAS,0,0,0,0,89
+8,In-house,Clark-style fusion,42,clean,NEU,784,9,7,0,0
+8,In-house,Clark-style fusion,42,clean,LYM,9,606,22,0,11
+8,In-house,Clark-style fusion,42,clean,MON,11,19,253,0,1
+8,In-house,Clark-style fusion,42,clean,EOS,0,0,0,92,0
+8,In-house,Clark-style fusion,42,clean,BAS,0,18,0,0,42
+8,In-house,Clark-style fusion,42,blur,NEU,784,9,7,0,0
+8,In-house,Clark-style fusion,42,blur,LYM,8,607,22,0,11
+8,In-house,Clark-style fusion,42,blur,MON,11,21,251,0,1
+8,In-house,Clark-style fusion,42,blur,EOS,0,0,0,92,0
+8,In-house,Clark-style fusion,42,blur,BAS,0,16,0,0,44
+8,In-house,Clark-style fusion,437,clean,NEU,784,6,10,0,0
+8,In-house,Clark-style fusion,437,clean,LYM,4,606,33,0,5
+8,In-house,Clark-style fusion,437,clean,MON,6,8,269,0,1
+8,In-house,Clark-style fusion,437,clean,EOS,0,0,0,92,0
+8,In-house,Clark-style fusion,437,clean,BAS,1,16,1,0,42
+8,In-house,Clark-style fusion,437,blur,NEU,784,6,10,0,0
+8,In-house,Clark-style fusion,437,blur,LYM,4,607,32,0,5
+8,In-house,Clark-style fusion,437,blur,MON,5,10,268,0,1
+8,In-house,Clark-style fusion,437,blur,EOS,0,0,0,92,0
+8,In-house,Clark-style fusion,437,blur,BAS,1,18,1,0,40
+8,In-house,Clark-style fusion,20261021,clean,NEU,782,8,10,0,0
+8,In-house,Clark-style fusion,20261021,clean,LYM,4,613,22,0,9
+8,In-house,Clark-style fusion,20261021,clean,MON,8,13,262,0,1
+8,In-house,Clark-style fusion,20261021,clean,EOS,0,0,0,92,0
+8,In-house,Clark-style fusion,20261021,clean,BAS,1,14,0,0,45
+8,In-house,Clark-style fusion,20261021,blur,NEU,783,7,10,0,0
+8,In-house,Clark-style fusion,20261021,blur,LYM,4,613,23,0,8
+8,In-house,Clark-style fusion,20261021,blur,MON,8,14,261,0,1
+8,In-house,Clark-style fusion,20261021,blur,EOS,0,0,0,92,0
+8,In-house,Clark-style fusion,20261021,blur,BAS,1,14,0,0,45
+8,In-house,Clark-style fusion,3407,clean,NEU,786,8,6,0,0
+8,In-house,Clark-style fusion,3407,clean,LYM,3,614,23,0,8
+8,In-house,Clark-style fusion,3407,clean,MON,11,20,253,0,0
+8,In-house,Clark-style fusion,3407,clean,EOS,0,1,0,91,0
+8,In-house,Clark-style fusion,3407,clean,BAS,1,16,1,0,42
+8,In-house,Clark-style fusion,3407,blur,NEU,786,8,6,0,0
+8,In-house,Clark-style fusion,3407,blur,LYM,3,620,20,0,5
+8,In-house,Clark-style fusion,3407,blur,MON,10,23,251,0,0
+8,In-house,Clark-style fusion,3407,blur,EOS,0,1,0,91,0
+8,In-house,Clark-style fusion,3407,blur,BAS,1,16,1,0,42
+8,In-house,Clark-style fusion,20261121,clean,NEU,783,7,9,0,1
+8,In-house,Clark-style fusion,20261121,clean,LYM,3,593,34,0,18
+8,In-house,Clark-style fusion,20261121,clean,MON,5,8,270,0,1
+8,In-house,Clark-style fusion,20261121,clean,EOS,0,0,0,92,0
+8,In-house,Clark-style fusion,20261121,clean,BAS,0,9,0,0,51
+8,In-house,Clark-style fusion,20261121,blur,NEU,784,6,9,0,1
+8,In-house,Clark-style fusion,20261121,blur,LYM,3,595,31,0,19
+8,In-house,Clark-style fusion,20261121,blur,MON,6,10,267,0,1
+8,In-house,Clark-style fusion,20261121,blur,EOS,0,0,0,92,0
+8,In-house,Clark-style fusion,20261121,blur,BAS,0,9,0,0,51
+8,In-house,Focal DS,42,clean,NEU,785,8,7,0,0
+8,In-house,Focal DS,42,clean,LYM,1,631,12,0,4
+8,In-house,Focal DS,42,clean,MON,8,13,262,0,1
+8,In-house,Focal DS,42,clean,EOS,0,0,0,92,0
+8,In-house,Focal DS,42,clean,BAS,1,16,1,0,42
+8,In-house,Focal DS,42,blur,NEU,785,8,7,0,0
+8,In-house,Focal DS,42,blur,LYM,1,630,13,0,4
+8,In-house,Focal DS,42,blur,MON,7,13,263,0,1
+8,In-house,Focal DS,42,blur,EOS,0,0,0,92,0
+8,In-house,Focal DS,42,blur,BAS,0,15,0,0,45
+8,In-house,Focal DS,437,clean,NEU,792,5,3,0,0
+8,In-house,Focal DS,437,clean,LYM,3,627,12,0,6
+8,In-house,Focal DS,437,clean,MON,6,15,262,0,1
+8,In-house,Focal DS,437,clean,EOS,0,0,0,92,0
+8,In-house,Focal DS,437,clean,BAS,1,14,0,0,45
+8,In-house,Focal DS,437,blur,NEU,790,5,5,0,0
+8,In-house,Focal DS,437,blur,LYM,3,626,14,0,5
+8,In-house,Focal DS,437,blur,MON,7,17,259,0,1
+8,In-house,Focal DS,437,blur,EOS,0,0,0,92,0
+8,In-house,Focal DS,437,blur,BAS,1,14,0,0,45
+8,In-house,Focal DS,20261021,clean,NEU,784,7,9,0,0
+8,In-house,Focal DS,20261021,clean,LYM,3,623,14,0,8
+8,In-house,Focal DS,20261021,clean,MON,6,15,262,0,1
+8,In-house,Focal DS,20261021,clean,EOS,0,0,0,92,0
+8,In-house,Focal DS,20261021,clean,BAS,0,16,0,0,44
+8,In-house,Focal DS,20261021,blur,NEU,788,6,6,0,0
+8,In-house,Focal DS,20261021,blur,LYM,3,621,13,0,11
+8,In-house,Focal DS,20261021,blur,MON,6,13,264,0,1
+8,In-house,Focal DS,20261021,blur,EOS,0,0,0,92,0
+8,In-house,Focal DS,20261021,blur,BAS,0,15,1,0,44
+8,In-house,Focal DS,3407,clean,NEU,788,6,6,0,0
+8,In-house,Focal DS,3407,clean,LYM,3,620,19,0,6
+8,In-house,Focal DS,3407,clean,MON,6,13,264,0,1
+8,In-house,Focal DS,3407,clean,EOS,0,0,0,92,0
+8,In-house,Focal DS,3407,clean,BAS,0,15,1,0,44
+8,In-house,Focal DS,3407,blur,NEU,788,7,5,0,0
+8,In-house,Focal DS,3407,blur,LYM,3,620,17,0,8
+8,In-house,Focal DS,3407,blur,MON,7,14,262,0,1
+8,In-house,Focal DS,3407,blur,EOS,0,0,0,92,0
+8,In-house,Focal DS,3407,blur,BAS,0,16,0,0,44
+8,In-house,Focal DS,20261121,clean,NEU,791,5,4,0,0
+8,In-house,Focal DS,20261121,clean,LYM,3,623,13,0,9
+8,In-house,Focal DS,20261121,clean,MON,5,16,262,0,1
+8,In-house,Focal DS,20261121,clean,EOS,0,0,0,92,0
+8,In-house,Focal DS,20261121,clean,BAS,0,15,0,0,45
+8,In-house,Focal DS,20261121,blur,NEU,792,4,4,0,0
+8,In-house,Focal DS,20261121,blur,LYM,5,622,11,0,10
+8,In-house,Focal DS,20261121,blur,MON,5,18,260,0,1
+8,In-house,Focal DS,20261121,blur,EOS,0,0,0,92,0
+8,In-house,Focal DS,20261121,blur,BAS,0,15,0,0,45
+8,PBC,Clark-style fusion,42,clean,NEU,1009,0,2,0,0
+8,PBC,Clark-style fusion,42,clean,LYM,1,363,3,0,0
+8,PBC,Clark-style fusion,42,clean,MON,0,2,443,0,0
+8,PBC,Clark-style fusion,42,clean,EOS,0,0,0,927,0
+8,PBC,Clark-style fusion,42,clean,BAS,0,0,1,0,348
+8,PBC,Clark-style fusion,42,blur,NEU,1010,0,1,0,0
+8,PBC,Clark-style fusion,42,blur,LYM,1,360,5,1,0
+8,PBC,Clark-style fusion,42,blur,MON,0,2,443,0,0
+8,PBC,Clark-style fusion,42,blur,EOS,0,0,0,927,0
+8,PBC,Clark-style fusion,42,blur,BAS,0,0,1,0,348
+8,PBC,Clark-style fusion,437,clean,NEU,1009,0,1,0,1
+8,PBC,Clark-style fusion,437,clean,LYM,1,362,4,0,0
+8,PBC,Clark-style fusion,437,clean,MON,1,1,443,0,0
+8,PBC,Clark-style fusion,437,clean,EOS,0,0,0,927,0
+8,PBC,Clark-style fusion,437,clean,BAS,0,0,0,0,349
+8,PBC,Clark-style fusion,437,blur,NEU,1009,0,1,0,1
+8,PBC,Clark-style fusion,437,blur,LYM,1,363,3,0,0
+8,PBC,Clark-style fusion,437,blur,MON,1,1,443,0,0
+8,PBC,Clark-style fusion,437,blur,EOS,1,0,0,926,0
+8,PBC,Clark-style fusion,437,blur,BAS,0,0,0,0,349
+8,PBC,Clark-style fusion,20261021,clean,NEU,1010,0,0,0,1
+8,PBC,Clark-style fusion,20261021,clean,LYM,0,364,3,0,0
+8,PBC,Clark-style fusion,20261021,clean,MON,1,2,442,0,0
+8,PBC,Clark-style fusion,20261021,clean,EOS,1,0,0,926,0
+8,PBC,Clark-style fusion,20261021,clean,BAS,0,1,0,0,348
+8,PBC,Clark-style fusion,20261021,blur,NEU,1010,0,0,0,1
+8,PBC,Clark-style fusion,20261021,blur,LYM,0,364,3,0,0
+8,PBC,Clark-style fusion,20261021,blur,MON,1,3,440,0,1
+8,PBC,Clark-style fusion,20261021,blur,EOS,1,0,0,926,0
+8,PBC,Clark-style fusion,20261021,blur,BAS,0,1,0,0,348
+8,PBC,Clark-style fusion,3407,clean,NEU,1010,0,1,0,0
+8,PBC,Clark-style fusion,3407,clean,LYM,0,363,3,0,1
+8,PBC,Clark-style fusion,3407,clean,MON,1,1,443,0,0
+8,PBC,Clark-style fusion,3407,clean,EOS,0,0,0,927,0
+8,PBC,Clark-style fusion,3407,clean,BAS,0,1,0,0,348
+8,PBC,Clark-style fusion,3407,blur,NEU,1009,0,1,0,1
+8,PBC,Clark-style fusion,3407,blur,LYM,0,364,2,0,1
+8,PBC,Clark-style fusion,3407,blur,MON,0,1,444,0,0
+8,PBC,Clark-style fusion,3407,blur,EOS,0,0,0,927,0
+8,PBC,Clark-style fusion,3407,blur,BAS,0,1,0,0,348
+8,PBC,Clark-style fusion,20261121,clean,NEU,1011,0,0,0,0
+8,PBC,Clark-style fusion,20261121,clean,LYM,0,364,3,0,0
+8,PBC,Clark-style fusion,20261121,clean,MON,0,2,443,0,0
+8,PBC,Clark-style fusion,20261121,clean,EOS,1,0,0,926,0
+8,PBC,Clark-style fusion,20261121,clean,BAS,0,0,0,0,349
+8,PBC,Clark-style fusion,20261121,blur,NEU,1011,0,0,0,0
+8,PBC,Clark-style fusion,20261121,blur,LYM,0,364,3,0,0
+8,PBC,Clark-style fusion,20261121,blur,MON,0,3,442,0,0
+8,PBC,Clark-style fusion,20261121,blur,EOS,1,0,0,926,0
+8,PBC,Clark-style fusion,20261121,blur,BAS,0,0,0,0,349
+8,PBC,Focal DS,42,clean,NEU,1010,0,0,0,1
+8,PBC,Focal DS,42,clean,LYM,0,361,4,1,1
+8,PBC,Focal DS,42,clean,MON,1,3,441,0,0
+8,PBC,Focal DS,42,clean,EOS,0,0,0,927,0
+8,PBC,Focal DS,42,clean,BAS,0,0,0,0,349
+8,PBC,Focal DS,42,blur,NEU,1009,0,2,0,0
+8,PBC,Focal DS,42,blur,LYM,0,361,6,0,0
+8,PBC,Focal DS,42,blur,MON,0,1,444,0,0
+8,PBC,Focal DS,42,blur,EOS,1,0,0,926,0
+8,PBC,Focal DS,42,blur,BAS,0,1,0,0,348
+8,PBC,Focal DS,437,clean,NEU,1011,0,0,0,0
+8,PBC,Focal DS,437,clean,LYM,1,363,3,0,0
+8,PBC,Focal DS,437,clean,MON,2,2,441,0,0
+8,PBC,Focal DS,437,clean,EOS,0,0,0,927,0
+8,PBC,Focal DS,437,clean,BAS,0,1,0,0,348
+8,PBC,Focal DS,437,blur,NEU,1011,0,0,0,0
+8,PBC,Focal DS,437,blur,LYM,2,363,2,0,0
+8,PBC,Focal DS,437,blur,MON,2,3,440,0,0
+8,PBC,Focal DS,437,blur,EOS,2,0,0,925,0
+8,PBC,Focal DS,437,blur,BAS,0,1,0,0,348
+8,PBC,Focal DS,20261021,clean,NEU,1010,0,0,0,1
+8,PBC,Focal DS,20261021,clean,LYM,0,361,5,0,1
+8,PBC,Focal DS,20261021,clean,MON,0,0,445,0,0
+8,PBC,Focal DS,20261021,clean,EOS,0,0,0,927,0
+8,PBC,Focal DS,20261021,clean,BAS,0,0,0,0,349
+8,PBC,Focal DS,20261021,blur,NEU,1008,0,2,0,1
+8,PBC,Focal DS,20261021,blur,LYM,0,361,6,0,0
+8,PBC,Focal DS,20261021,blur,MON,0,1,443,0,1
+8,PBC,Focal DS,20261021,blur,EOS,1,0,0,926,0
+8,PBC,Focal DS,20261021,blur,BAS,1,1,0,0,347
+8,PBC,Focal DS,3407,clean,NEU,1009,0,0,1,1
+8,PBC,Focal DS,3407,clean,LYM,0,361,5,1,0
+8,PBC,Focal DS,3407,clean,MON,1,1,443,0,0
+8,PBC,Focal DS,3407,clean,EOS,0,0,0,927,0
+8,PBC,Focal DS,3407,clean,BAS,0,1,0,0,348
+8,PBC,Focal DS,3407,blur,NEU,1009,0,1,1,0
+8,PBC,Focal DS,3407,blur,LYM,0,362,4,1,0
+8,PBC,Focal DS,3407,blur,MON,1,1,443,0,0
+8,PBC,Focal DS,3407,blur,EOS,0,0,0,927,0
+8,PBC,Focal DS,3407,blur,BAS,0,1,0,0,348
+8,PBC,Focal DS,20261121,clean,NEU,1010,0,0,0,1
+8,PBC,Focal DS,20261121,clean,LYM,1,362,3,1,0
+8,PBC,Focal DS,20261121,clean,MON,1,2,441,0,1
+8,PBC,Focal DS,20261121,clean,EOS,0,0,0,927,0
+8,PBC,Focal DS,20261121,clean,BAS,0,1,0,0,348
+8,PBC,Focal DS,20261121,blur,NEU,1010,0,1,0,0
+8,PBC,Focal DS,20261121,blur,LYM,1,362,3,1,0
+8,PBC,Focal DS,20261121,blur,MON,1,2,442,0,0
+8,PBC,Focal DS,20261121,blur,EOS,1,0,0,926,0
+8,PBC,Focal DS,20261121,blur,BAS,0,1,0,0,348
+9,In-house,BACRS_epsilon=0,42,clean,NEU,793,4,3,0,0
+9,In-house,BACRS_epsilon=0,42,clean,LYM,2,626,11,0,9
+9,In-house,BACRS_epsilon=0,42,clean,MON,9,19,255,0,1
+9,In-house,BACRS_epsilon=0,42,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0,42,clean,BAS,0,11,0,0,49
+9,In-house,BACRS_epsilon=0,42,blur,NEU,792,4,3,0,1
+9,In-house,BACRS_epsilon=0,42,blur,LYM,4,625,10,0,9
+9,In-house,BACRS_epsilon=0,42,blur,MON,10,21,252,0,1
+9,In-house,BACRS_epsilon=0,42,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0,42,blur,BAS,0,11,0,0,49
+9,In-house,BACRS_epsilon=0,437,clean,NEU,786,7,7,0,0
+9,In-house,BACRS_epsilon=0,437,clean,LYM,3,629,11,0,5
+9,In-house,BACRS_epsilon=0,437,clean,MON,6,17,261,0,0
+9,In-house,BACRS_epsilon=0,437,clean,EOS,1,0,0,91,0
+9,In-house,BACRS_epsilon=0,437,clean,BAS,0,21,0,0,39
+9,In-house,BACRS_epsilon=0,437,blur,NEU,787,8,5,0,0
+9,In-house,BACRS_epsilon=0,437,blur,LYM,3,629,10,0,6
+9,In-house,BACRS_epsilon=0,437,blur,MON,8,23,253,0,0
+9,In-house,BACRS_epsilon=0,437,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_epsilon=0,437,blur,BAS,0,19,0,0,41
+9,In-house,BACRS_epsilon=0,20261021,clean,NEU,785,5,10,0,0
+9,In-house,BACRS_epsilon=0,20261021,clean,LYM,2,629,11,0,6
+9,In-house,BACRS_epsilon=0,20261021,clean,MON,6,19,258,0,1
+9,In-house,BACRS_epsilon=0,20261021,clean,EOS,1,0,0,91,0
+9,In-house,BACRS_epsilon=0,20261021,clean,BAS,1,14,1,0,44
+9,In-house,BACRS_epsilon=0,20261021,blur,NEU,785,5,10,0,0
+9,In-house,BACRS_epsilon=0,20261021,blur,LYM,3,626,12,0,7
+9,In-house,BACRS_epsilon=0,20261021,blur,MON,6,18,259,0,1
+9,In-house,BACRS_epsilon=0,20261021,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_epsilon=0,20261021,blur,BAS,0,15,0,0,45
+9,In-house,BACRS_epsilon=0,3407,clean,NEU,792,4,4,0,0
+9,In-house,BACRS_epsilon=0,3407,clean,LYM,4,620,17,0,7
+9,In-house,BACRS_epsilon=0,3407,clean,MON,6,15,262,0,1
+9,In-house,BACRS_epsilon=0,3407,clean,EOS,1,0,0,91,0
+9,In-house,BACRS_epsilon=0,3407,clean,BAS,1,15,1,0,43
+9,In-house,BACRS_epsilon=0,3407,blur,NEU,791,4,5,0,0
+9,In-house,BACRS_epsilon=0,3407,blur,LYM,4,621,15,0,8
+9,In-house,BACRS_epsilon=0,3407,blur,MON,5,17,261,0,1
+9,In-house,BACRS_epsilon=0,3407,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_epsilon=0,3407,blur,BAS,1,14,1,0,44
+9,In-house,BACRS_epsilon=0,20261121,clean,NEU,785,7,8,0,0
+9,In-house,BACRS_epsilon=0,20261121,clean,LYM,3,629,11,0,5
+9,In-house,BACRS_epsilon=0,20261121,clean,MON,4,13,266,0,1
+9,In-house,BACRS_epsilon=0,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0,20261121,clean,BAS,0,13,0,0,47
+9,In-house,BACRS_epsilon=0,20261121,blur,NEU,786,7,7,0,0
+9,In-house,BACRS_epsilon=0,20261121,blur,LYM,3,629,12,0,4
+9,In-house,BACRS_epsilon=0,20261121,blur,MON,3,17,263,0,1
+9,In-house,BACRS_epsilon=0,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0,20261121,blur,BAS,0,13,0,0,47
+9,In-house,BACRS_epsilon=0.01,42,clean,NEU,786,7,7,0,0
+9,In-house,BACRS_epsilon=0.01,42,clean,LYM,3,631,10,0,4
+9,In-house,BACRS_epsilon=0.01,42,clean,MON,10,19,254,0,1
+9,In-house,BACRS_epsilon=0.01,42,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,42,clean,BAS,0,17,1,0,42
+9,In-house,BACRS_epsilon=0.01,42,blur,NEU,788,7,5,0,0
+9,In-house,BACRS_epsilon=0.01,42,blur,LYM,3,632,10,0,3
+9,In-house,BACRS_epsilon=0.01,42,blur,MON,9,23,251,0,1
+9,In-house,BACRS_epsilon=0.01,42,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,42,blur,BAS,0,18,1,0,41
+9,In-house,BACRS_epsilon=0.01,437,clean,NEU,790,4,6,0,0
+9,In-house,BACRS_epsilon=0.01,437,clean,LYM,3,627,15,0,3
+9,In-house,BACRS_epsilon=0.01,437,clean,MON,8,14,261,0,1
+9,In-house,BACRS_epsilon=0.01,437,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,437,clean,BAS,0,20,0,0,40
+9,In-house,BACRS_epsilon=0.01,437,blur,NEU,791,5,4,0,0
+9,In-house,BACRS_epsilon=0.01,437,blur,LYM,3,629,12,0,4
+9,In-house,BACRS_epsilon=0.01,437,blur,MON,9,22,252,0,1
+9,In-house,BACRS_epsilon=0.01,437,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,437,blur,BAS,0,20,0,0,40
+9,In-house,BACRS_epsilon=0.01,20261021,clean,NEU,786,5,9,0,0
+9,In-house,BACRS_epsilon=0.01,20261021,clean,LYM,1,627,18,0,2
+9,In-house,BACRS_epsilon=0.01,20261021,clean,MON,5,14,264,0,1
+9,In-house,BACRS_epsilon=0.01,20261021,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,20261021,clean,BAS,1,18,0,0,41
+9,In-house,BACRS_epsilon=0.01,20261021,blur,NEU,785,5,10,0,0
+9,In-house,BACRS_epsilon=0.01,20261021,blur,LYM,2,628,16,0,2
+9,In-house,BACRS_epsilon=0.01,20261021,blur,MON,5,19,259,0,1
+9,In-house,BACRS_epsilon=0.01,20261021,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,20261021,blur,BAS,1,19,0,0,40
+9,In-house,BACRS_epsilon=0.01,3407,clean,NEU,788,6,6,0,0
+9,In-house,BACRS_epsilon=0.01,3407,clean,LYM,3,621,19,0,5
+9,In-house,BACRS_epsilon=0.01,3407,clean,MON,6,12,265,0,1
+9,In-house,BACRS_epsilon=0.01,3407,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,3407,clean,BAS,0,16,0,0,44
+9,In-house,BACRS_epsilon=0.01,3407,blur,NEU,787,6,7,0,0
+9,In-house,BACRS_epsilon=0.01,3407,blur,LYM,3,621,19,0,5
+9,In-house,BACRS_epsilon=0.01,3407,blur,MON,5,13,265,0,1
+9,In-house,BACRS_epsilon=0.01,3407,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,3407,blur,BAS,0,16,0,0,44
+9,In-house,BACRS_epsilon=0.01,20261121,clean,NEU,788,6,6,0,0
+9,In-house,BACRS_epsilon=0.01,20261121,clean,LYM,4,625,12,0,7
+9,In-house,BACRS_epsilon=0.01,20261121,clean,MON,7,14,262,0,1
+9,In-house,BACRS_epsilon=0.01,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,20261121,clean,BAS,0,14,0,1,45
+9,In-house,BACRS_epsilon=0.01,20261121,blur,NEU,786,9,5,0,0
+9,In-house,BACRS_epsilon=0.01,20261121,blur,LYM,4,625,13,0,6
+9,In-house,BACRS_epsilon=0.01,20261121,blur,MON,7,19,257,0,1
+9,In-house,BACRS_epsilon=0.01,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.01,20261121,blur,BAS,0,15,0,0,45
+9,In-house,BACRS_epsilon=0.05,42,clean,NEU,788,6,6,0,0
+9,In-house,BACRS_epsilon=0.05,42,clean,LYM,2,631,11,0,4
+9,In-house,BACRS_epsilon=0.05,42,clean,MON,10,19,255,0,0
+9,In-house,BACRS_epsilon=0.05,42,clean,EOS,0,0,0,91,1
+9,In-house,BACRS_epsilon=0.05,42,clean,BAS,0,18,1,0,41
+9,In-house,BACRS_epsilon=0.05,42,blur,NEU,790,5,4,0,1
+9,In-house,BACRS_epsilon=0.05,42,blur,LYM,2,631,11,0,4
+9,In-house,BACRS_epsilon=0.05,42,blur,MON,10,25,249,0,0
+9,In-house,BACRS_epsilon=0.05,42,blur,EOS,0,0,0,91,1
+9,In-house,BACRS_epsilon=0.05,42,blur,BAS,0,18,0,0,42
+9,In-house,BACRS_epsilon=0.05,437,clean,NEU,791,6,3,0,0
+9,In-house,BACRS_epsilon=0.05,437,clean,LYM,2,625,17,0,4
+9,In-house,BACRS_epsilon=0.05,437,clean,MON,8,18,258,0,0
+9,In-house,BACRS_epsilon=0.05,437,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.05,437,clean,BAS,0,16,0,0,44
+9,In-house,BACRS_epsilon=0.05,437,blur,NEU,791,5,4,0,0
+9,In-house,BACRS_epsilon=0.05,437,blur,LYM,3,627,14,0,4
+9,In-house,BACRS_epsilon=0.05,437,blur,MON,8,23,253,0,0
+9,In-house,BACRS_epsilon=0.05,437,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_epsilon=0.05,437,blur,BAS,0,16,0,0,44
+9,In-house,BACRS_epsilon=0.05,20261021,clean,NEU,784,6,10,0,0
+9,In-house,BACRS_epsilon=0.05,20261021,clean,LYM,2,629,13,0,4
+9,In-house,BACRS_epsilon=0.05,20261021,clean,MON,5,14,264,0,1
+9,In-house,BACRS_epsilon=0.05,20261021,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.05,20261021,clean,BAS,0,14,1,0,45
+9,In-house,BACRS_epsilon=0.05,20261021,blur,NEU,785,6,9,0,0
+9,In-house,BACRS_epsilon=0.05,20261021,blur,LYM,2,630,11,0,5
+9,In-house,BACRS_epsilon=0.05,20261021,blur,MON,6,17,260,0,1
+9,In-house,BACRS_epsilon=0.05,20261021,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.05,20261021,blur,BAS,0,14,1,0,45
+9,In-house,BACRS_epsilon=0.05,3407,clean,NEU,789,4,7,0,0
+9,In-house,BACRS_epsilon=0.05,3407,clean,LYM,4,620,16,0,8
+9,In-house,BACRS_epsilon=0.05,3407,clean,MON,5,15,263,0,1
+9,In-house,BACRS_epsilon=0.05,3407,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.05,3407,clean,BAS,1,16,1,0,42
+9,In-house,BACRS_epsilon=0.05,3407,blur,NEU,790,4,6,0,0
+9,In-house,BACRS_epsilon=0.05,3407,blur,LYM,4,616,17,0,11
+9,In-house,BACRS_epsilon=0.05,3407,blur,MON,5,19,259,0,1
+9,In-house,BACRS_epsilon=0.05,3407,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.05,3407,blur,BAS,1,16,0,0,43
+9,In-house,BACRS_epsilon=0.05,20261121,clean,NEU,785,6,8,0,1
+9,In-house,BACRS_epsilon=0.05,20261121,clean,LYM,2,621,16,0,9
+9,In-house,BACRS_epsilon=0.05,20261121,clean,MON,5,14,264,0,1
+9,In-house,BACRS_epsilon=0.05,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.05,20261121,clean,BAS,0,12,1,0,47
+9,In-house,BACRS_epsilon=0.05,20261121,blur,NEU,785,7,7,0,1
+9,In-house,BACRS_epsilon=0.05,20261121,blur,LYM,2,621,16,0,9
+9,In-house,BACRS_epsilon=0.05,20261121,blur,MON,6,16,261,0,1
+9,In-house,BACRS_epsilon=0.05,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.05,20261121,blur,BAS,0,12,0,0,48
+9,In-house,BACRS_epsilon=0.2,42,clean,NEU,790,5,5,0,0
+9,In-house,BACRS_epsilon=0.2,42,clean,LYM,3,630,12,0,3
+9,In-house,BACRS_epsilon=0.2,42,clean,MON,12,14,257,0,1
+9,In-house,BACRS_epsilon=0.2,42,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.2,42,clean,BAS,1,12,1,0,46
+9,In-house,BACRS_epsilon=0.2,42,blur,NEU,791,5,4,0,0
+9,In-house,BACRS_epsilon=0.2,42,blur,LYM,4,627,13,0,4
+9,In-house,BACRS_epsilon=0.2,42,blur,MON,12,17,254,0,1
+9,In-house,BACRS_epsilon=0.2,42,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.2,42,blur,BAS,1,14,0,0,45
+9,In-house,BACRS_epsilon=0.2,437,clean,NEU,791,5,4,0,0
+9,In-house,BACRS_epsilon=0.2,437,clean,LYM,2,633,11,0,2
+9,In-house,BACRS_epsilon=0.2,437,clean,MON,8,13,262,0,1
+9,In-house,BACRS_epsilon=0.2,437,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.2,437,clean,BAS,0,16,0,1,43
+9,In-house,BACRS_epsilon=0.2,437,blur,NEU,791,5,4,0,0
+9,In-house,BACRS_epsilon=0.2,437,blur,LYM,2,635,9,0,2
+9,In-house,BACRS_epsilon=0.2,437,blur,MON,9,15,259,0,1
+9,In-house,BACRS_epsilon=0.2,437,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_epsilon=0.2,437,blur,BAS,0,15,0,1,44
+9,In-house,BACRS_epsilon=0.2,20261021,clean,NEU,791,4,5,0,0
+9,In-house,BACRS_epsilon=0.2,20261021,clean,LYM,4,620,18,0,6
+9,In-house,BACRS_epsilon=0.2,20261021,clean,MON,5,10,268,0,1
+9,In-house,BACRS_epsilon=0.2,20261021,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.2,20261021,clean,BAS,0,13,1,0,46
+9,In-house,BACRS_epsilon=0.2,20261021,blur,NEU,791,4,5,0,0
+9,In-house,BACRS_epsilon=0.2,20261021,blur,LYM,4,620,18,0,6
+9,In-house,BACRS_epsilon=0.2,20261021,blur,MON,5,13,265,0,1
+9,In-house,BACRS_epsilon=0.2,20261021,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.2,20261021,blur,BAS,0,14,1,0,45
+9,In-house,BACRS_epsilon=0.2,3407,clean,NEU,788,6,6,0,0
+9,In-house,BACRS_epsilon=0.2,3407,clean,LYM,2,628,13,0,5
+9,In-house,BACRS_epsilon=0.2,3407,clean,MON,7,15,261,0,1
+9,In-house,BACRS_epsilon=0.2,3407,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.2,3407,clean,BAS,0,17,1,0,42
+9,In-house,BACRS_epsilon=0.2,3407,blur,NEU,788,6,6,0,0
+9,In-house,BACRS_epsilon=0.2,3407,blur,LYM,3,627,11,0,7
+9,In-house,BACRS_epsilon=0.2,3407,blur,MON,8,20,255,0,1
+9,In-house,BACRS_epsilon=0.2,3407,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.2,3407,blur,BAS,0,18,1,0,41
+9,In-house,BACRS_epsilon=0.2,20261121,clean,NEU,792,2,5,0,1
+9,In-house,BACRS_epsilon=0.2,20261121,clean,LYM,4,617,17,0,10
+9,In-house,BACRS_epsilon=0.2,20261121,clean,MON,5,9,269,0,1
+9,In-house,BACRS_epsilon=0.2,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.2,20261121,clean,BAS,1,14,1,0,44
+9,In-house,BACRS_epsilon=0.2,20261121,blur,NEU,791,3,5,0,1
+9,In-house,BACRS_epsilon=0.2,20261121,blur,LYM,4,619,16,0,9
+9,In-house,BACRS_epsilon=0.2,20261121,blur,MON,5,12,266,0,1
+9,In-house,BACRS_epsilon=0.2,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_epsilon=0.2,20261121,blur,BAS,1,15,0,0,44
+9,In-house,BACRS_depth=0,42,clean,NEU,789,6,5,0,0
+9,In-house,BACRS_depth=0,42,clean,LYM,5,625,9,0,9
+9,In-house,BACRS_depth=0,42,clean,MON,13,19,251,0,1
+9,In-house,BACRS_depth=0,42,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=0,42,clean,BAS,0,11,0,0,49
+9,In-house,BACRS_depth=0,42,blur,NEU,788,6,6,0,0
+9,In-house,BACRS_depth=0,42,blur,LYM,7,623,9,0,9
+9,In-house,BACRS_depth=0,42,blur,MON,10,22,251,0,1
+9,In-house,BACRS_depth=0,42,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=0,42,blur,BAS,0,11,0,0,49
+9,In-house,BACRS_depth=0,437,clean,NEU,790,4,6,0,0
+9,In-house,BACRS_depth=0,437,clean,LYM,3,622,20,0,3
+9,In-house,BACRS_depth=0,437,clean,MON,9,11,263,0,1
+9,In-house,BACRS_depth=0,437,clean,EOS,1,0,0,91,0
+9,In-house,BACRS_depth=0,437,clean,BAS,0,17,0,0,43
+9,In-house,BACRS_depth=0,437,blur,NEU,791,3,6,0,0
+9,In-house,BACRS_depth=0,437,blur,LYM,3,624,18,0,3
+9,In-house,BACRS_depth=0,437,blur,MON,9,16,258,0,1
+9,In-house,BACRS_depth=0,437,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_depth=0,437,blur,BAS,0,18,0,0,42
+9,In-house,BACRS_depth=0,20261021,clean,NEU,786,7,7,0,0
+9,In-house,BACRS_depth=0,20261021,clean,LYM,4,618,17,0,9
+9,In-house,BACRS_depth=0,20261021,clean,MON,6,14,263,0,1
+9,In-house,BACRS_depth=0,20261021,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=0,20261021,clean,BAS,0,12,1,0,47
+9,In-house,BACRS_depth=0,20261021,blur,NEU,787,7,6,0,0
+9,In-house,BACRS_depth=0,20261021,blur,LYM,4,623,13,0,8
+9,In-house,BACRS_depth=0,20261021,blur,MON,5,16,262,0,1
+9,In-house,BACRS_depth=0,20261021,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_depth=0,20261021,blur,BAS,0,14,1,0,45
+9,In-house,BACRS_depth=0,3407,clean,NEU,783,8,9,0,0
+9,In-house,BACRS_depth=0,3407,clean,LYM,4,616,20,0,8
+9,In-house,BACRS_depth=0,3407,clean,MON,5,9,269,0,1
+9,In-house,BACRS_depth=0,3407,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=0,3407,clean,BAS,1,13,1,1,44
+9,In-house,BACRS_depth=0,3407,blur,NEU,784,7,9,0,0
+9,In-house,BACRS_depth=0,3407,blur,LYM,4,616,21,0,7
+9,In-house,BACRS_depth=0,3407,blur,MON,6,11,266,0,1
+9,In-house,BACRS_depth=0,3407,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=0,3407,blur,BAS,1,13,1,1,44
+9,In-house,BACRS_depth=0,20261121,clean,NEU,789,6,5,0,0
+9,In-house,BACRS_depth=0,20261121,clean,LYM,2,631,12,0,3
+9,In-house,BACRS_depth=0,20261121,clean,MON,9,18,256,0,1
+9,In-house,BACRS_depth=0,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=0,20261121,clean,BAS,0,15,1,0,44
+9,In-house,BACRS_depth=0,20261121,blur,NEU,791,5,4,0,0
+9,In-house,BACRS_depth=0,20261121,blur,LYM,3,630,12,0,3
+9,In-house,BACRS_depth=0,20261121,blur,MON,8,17,258,0,1
+9,In-house,BACRS_depth=0,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=0,20261121,blur,BAS,0,15,0,0,45
+9,In-house,BACRS_depth=3,42,clean,NEU,791,3,5,0,1
+9,In-house,BACRS_depth=3,42,clean,LYM,6,615,19,0,8
+9,In-house,BACRS_depth=3,42,clean,MON,5,13,265,0,1
+9,In-house,BACRS_depth=3,42,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=3,42,clean,BAS,1,14,1,0,44
+9,In-house,BACRS_depth=3,42,blur,NEU,792,4,3,0,1
+9,In-house,BACRS_depth=3,42,blur,LYM,8,622,11,0,7
+9,In-house,BACRS_depth=3,42,blur,MON,6,17,260,0,1
+9,In-house,BACRS_depth=3,42,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=3,42,blur,BAS,1,12,1,0,46
+9,In-house,BACRS_depth=3,437,clean,NEU,789,4,7,0,0
+9,In-house,BACRS_depth=3,437,clean,LYM,1,622,20,0,5
+9,In-house,BACRS_depth=3,437,clean,MON,7,9,268,0,0
+9,In-house,BACRS_depth=3,437,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=3,437,clean,BAS,0,16,1,0,43
+9,In-house,BACRS_depth=3,437,blur,NEU,790,5,5,0,0
+9,In-house,BACRS_depth=3,437,blur,LYM,1,620,21,0,6
+9,In-house,BACRS_depth=3,437,blur,MON,8,10,266,0,0
+9,In-house,BACRS_depth=3,437,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=3,437,blur,BAS,0,17,0,0,43
+9,In-house,BACRS_depth=3,20261021,clean,NEU,785,5,10,0,0
+9,In-house,BACRS_depth=3,20261021,clean,LYM,2,621,18,0,7
+9,In-house,BACRS_depth=3,20261021,clean,MON,4,14,265,0,1
+9,In-house,BACRS_depth=3,20261021,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=3,20261021,clean,BAS,0,12,1,0,47
+9,In-house,BACRS_depth=3,20261021,blur,NEU,784,6,10,0,0
+9,In-house,BACRS_depth=3,20261021,blur,LYM,2,621,18,0,7
+9,In-house,BACRS_depth=3,20261021,blur,MON,5,16,262,0,1
+9,In-house,BACRS_depth=3,20261021,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_depth=3,20261021,blur,BAS,0,13,1,0,46
+9,In-house,BACRS_depth=3,3407,clean,NEU,786,5,8,0,1
+9,In-house,BACRS_depth=3,3407,clean,LYM,1,623,19,0,5
+9,In-house,BACRS_depth=3,3407,clean,MON,5,14,264,0,1
+9,In-house,BACRS_depth=3,3407,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=3,3407,clean,BAS,0,17,1,1,41
+9,In-house,BACRS_depth=3,3407,blur,NEU,787,5,8,0,0
+9,In-house,BACRS_depth=3,3407,blur,LYM,3,621,19,0,5
+9,In-house,BACRS_depth=3,3407,blur,MON,5,15,263,0,1
+9,In-house,BACRS_depth=3,3407,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=3,3407,blur,BAS,0,16,1,1,42
+9,In-house,BACRS_depth=3,20261121,clean,NEU,790,4,5,0,1
+9,In-house,BACRS_depth=3,20261121,clean,LYM,3,626,14,0,5
+9,In-house,BACRS_depth=3,20261121,clean,MON,6,13,264,0,1
+9,In-house,BACRS_depth=3,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=3,20261121,clean,BAS,0,14,1,0,45
+9,In-house,BACRS_depth=3,20261121,blur,NEU,789,5,5,0,1
+9,In-house,BACRS_depth=3,20261121,blur,LYM,4,625,14,0,5
+9,In-house,BACRS_depth=3,20261121,blur,MON,6,17,260,0,1
+9,In-house,BACRS_depth=3,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=3,20261121,blur,BAS,0,13,1,0,46
+9,In-house,BACRS_depth=9,42,clean,NEU,791,6,3,0,0
+9,In-house,BACRS_depth=9,42,clean,LYM,3,632,8,0,5
+9,In-house,BACRS_depth=9,42,clean,MON,11,20,253,0,0
+9,In-house,BACRS_depth=9,42,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=9,42,clean,BAS,0,14,0,0,46
+9,In-house,BACRS_depth=9,42,blur,NEU,790,5,5,0,0
+9,In-house,BACRS_depth=9,42,blur,LYM,5,631,7,0,5
+9,In-house,BACRS_depth=9,42,blur,MON,12,24,248,0,0
+9,In-house,BACRS_depth=9,42,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=9,42,blur,BAS,0,14,0,0,46
+9,In-house,BACRS_depth=9,437,clean,NEU,791,5,4,0,0
+9,In-house,BACRS_depth=9,437,clean,LYM,2,619,20,0,7
+9,In-house,BACRS_depth=9,437,clean,MON,10,9,265,0,0
+9,In-house,BACRS_depth=9,437,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=9,437,clean,BAS,0,15,1,0,44
+9,In-house,BACRS_depth=9,437,blur,NEU,791,6,3,0,0
+9,In-house,BACRS_depth=9,437,blur,LYM,2,621,19,0,6
+9,In-house,BACRS_depth=9,437,blur,MON,9,11,264,0,0
+9,In-house,BACRS_depth=9,437,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=9,437,blur,BAS,0,15,0,0,45
+9,In-house,BACRS_depth=9,20261021,clean,NEU,786,6,8,0,0
+9,In-house,BACRS_depth=9,20261021,clean,LYM,5,627,11,0,5
+9,In-house,BACRS_depth=9,20261021,clean,MON,8,14,261,0,1
+9,In-house,BACRS_depth=9,20261021,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=9,20261021,clean,BAS,0,15,1,0,44
+9,In-house,BACRS_depth=9,20261021,blur,NEU,786,7,7,0,0
+9,In-house,BACRS_depth=9,20261021,blur,LYM,4,626,13,0,5
+9,In-house,BACRS_depth=9,20261021,blur,MON,6,16,261,0,1
+9,In-house,BACRS_depth=9,20261021,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_depth=9,20261021,blur,BAS,0,15,1,0,44
+9,In-house,BACRS_depth=9,3407,clean,NEU,790,5,5,0,0
+9,In-house,BACRS_depth=9,3407,clean,LYM,4,625,12,0,7
+9,In-house,BACRS_depth=9,3407,clean,MON,9,17,257,0,1
+9,In-house,BACRS_depth=9,3407,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=9,3407,clean,BAS,0,14,1,0,45
+9,In-house,BACRS_depth=9,3407,blur,NEU,790,5,5,0,0
+9,In-house,BACRS_depth=9,3407,blur,LYM,4,627,10,0,7
+9,In-house,BACRS_depth=9,3407,blur,MON,8,20,255,0,1
+9,In-house,BACRS_depth=9,3407,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=9,3407,blur,BAS,0,15,1,0,44
+9,In-house,BACRS_depth=9,20261121,clean,NEU,788,8,4,0,0
+9,In-house,BACRS_depth=9,20261121,clean,LYM,2,625,14,0,7
+9,In-house,BACRS_depth=9,20261121,clean,MON,6,13,264,0,1
+9,In-house,BACRS_depth=9,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=9,20261121,clean,BAS,0,15,1,0,44
+9,In-house,BACRS_depth=9,20261121,blur,NEU,787,9,4,0,0
+9,In-house,BACRS_depth=9,20261121,blur,LYM,2,626,14,0,6
+9,In-house,BACRS_depth=9,20261121,blur,MON,6,15,262,0,1
+9,In-house,BACRS_depth=9,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_depth=9,20261121,blur,BAS,0,14,1,0,45
+9,In-house,BACRS_lambda_max=0.01,42,clean,NEU,787,5,8,0,0
+9,In-house,BACRS_lambda_max=0.01,42,clean,LYM,2,629,13,0,4
+9,In-house,BACRS_lambda_max=0.01,42,clean,MON,7,16,260,0,1
+9,In-house,BACRS_lambda_max=0.01,42,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,42,clean,BAS,0,13,1,0,46
+9,In-house,BACRS_lambda_max=0.01,42,blur,NEU,787,6,7,0,0
+9,In-house,BACRS_lambda_max=0.01,42,blur,LYM,2,630,12,0,4
+9,In-house,BACRS_lambda_max=0.01,42,blur,MON,6,18,259,0,1
+9,In-house,BACRS_lambda_max=0.01,42,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,42,blur,BAS,0,15,0,0,45
+9,In-house,BACRS_lambda_max=0.01,437,clean,NEU,791,3,6,0,0
+9,In-house,BACRS_lambda_max=0.01,437,clean,LYM,2,629,13,0,4
+9,In-house,BACRS_lambda_max=0.01,437,clean,MON,6,16,262,0,0
+9,In-house,BACRS_lambda_max=0.01,437,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,437,clean,BAS,0,16,1,0,43
+9,In-house,BACRS_lambda_max=0.01,437,blur,NEU,791,3,6,0,0
+9,In-house,BACRS_lambda_max=0.01,437,blur,LYM,3,629,13,0,3
+9,In-house,BACRS_lambda_max=0.01,437,blur,MON,7,18,259,0,0
+9,In-house,BACRS_lambda_max=0.01,437,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,437,blur,BAS,0,17,1,0,42
+9,In-house,BACRS_lambda_max=0.01,20261021,clean,NEU,786,6,8,0,0
+9,In-house,BACRS_lambda_max=0.01,20261021,clean,LYM,2,631,10,0,5
+9,In-house,BACRS_lambda_max=0.01,20261021,clean,MON,6,19,258,0,1
+9,In-house,BACRS_lambda_max=0.01,20261021,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,20261021,clean,BAS,0,14,1,0,45
+9,In-house,BACRS_lambda_max=0.01,20261021,blur,NEU,788,5,7,0,0
+9,In-house,BACRS_lambda_max=0.01,20261021,blur,LYM,2,629,11,0,6
+9,In-house,BACRS_lambda_max=0.01,20261021,blur,MON,6,20,257,0,1
+9,In-house,BACRS_lambda_max=0.01,20261021,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,20261021,blur,BAS,0,14,1,0,45
+9,In-house,BACRS_lambda_max=0.01,3407,clean,NEU,783,8,9,0,0
+9,In-house,BACRS_lambda_max=0.01,3407,clean,LYM,1,614,23,0,10
+9,In-house,BACRS_lambda_max=0.01,3407,clean,MON,5,13,265,0,1
+9,In-house,BACRS_lambda_max=0.01,3407,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,3407,clean,BAS,0,15,1,1,43
+9,In-house,BACRS_lambda_max=0.01,3407,blur,NEU,783,8,8,0,1
+9,In-house,BACRS_lambda_max=0.01,3407,blur,LYM,1,618,19,0,10
+9,In-house,BACRS_lambda_max=0.01,3407,blur,MON,5,15,263,0,1
+9,In-house,BACRS_lambda_max=0.01,3407,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,3407,blur,BAS,0,16,0,1,43
+9,In-house,BACRS_lambda_max=0.01,20261121,clean,NEU,791,3,5,0,1
+9,In-house,BACRS_lambda_max=0.01,20261121,clean,LYM,3,625,12,0,8
+9,In-house,BACRS_lambda_max=0.01,20261121,clean,MON,7,16,260,0,1
+9,In-house,BACRS_lambda_max=0.01,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,20261121,clean,BAS,0,15,1,0,44
+9,In-house,BACRS_lambda_max=0.01,20261121,blur,NEU,793,2,4,0,1
+9,In-house,BACRS_lambda_max=0.01,20261121,blur,LYM,4,627,10,0,7
+9,In-house,BACRS_lambda_max=0.01,20261121,blur,MON,7,18,258,0,1
+9,In-house,BACRS_lambda_max=0.01,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.01,20261121,blur,BAS,0,16,1,0,43
+9,In-house,BACRS_lambda_max=0.05,42,clean,NEU,789,7,4,0,0
+9,In-house,BACRS_lambda_max=0.05,42,clean,LYM,1,636,8,0,3
+9,In-house,BACRS_lambda_max=0.05,42,clean,MON,8,22,254,0,0
+9,In-house,BACRS_lambda_max=0.05,42,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,42,clean,BAS,0,16,0,0,44
+9,In-house,BACRS_lambda_max=0.05,42,blur,NEU,789,7,4,0,0
+9,In-house,BACRS_lambda_max=0.05,42,blur,LYM,2,634,7,0,5
+9,In-house,BACRS_lambda_max=0.05,42,blur,MON,6,31,246,0,1
+9,In-house,BACRS_lambda_max=0.05,42,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,42,blur,BAS,0,16,0,0,44
+9,In-house,BACRS_lambda_max=0.05,437,clean,NEU,789,6,5,0,0
+9,In-house,BACRS_lambda_max=0.05,437,clean,LYM,3,625,14,0,6
+9,In-house,BACRS_lambda_max=0.05,437,clean,MON,9,12,262,0,1
+9,In-house,BACRS_lambda_max=0.05,437,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,437,clean,BAS,0,15,1,0,44
+9,In-house,BACRS_lambda_max=0.05,437,blur,NEU,789,7,4,0,0
+9,In-house,BACRS_lambda_max=0.05,437,blur,LYM,3,625,13,0,7
+9,In-house,BACRS_lambda_max=0.05,437,blur,MON,10,18,255,0,1
+9,In-house,BACRS_lambda_max=0.05,437,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,437,blur,BAS,0,16,1,0,43
+9,In-house,BACRS_lambda_max=0.05,20261021,clean,NEU,786,5,9,0,0
+9,In-house,BACRS_lambda_max=0.05,20261021,clean,LYM,2,624,15,0,7
+9,In-house,BACRS_lambda_max=0.05,20261021,clean,MON,6,13,264,0,1
+9,In-house,BACRS_lambda_max=0.05,20261021,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,20261021,clean,BAS,1,14,1,0,44
+9,In-house,BACRS_lambda_max=0.05,20261021,blur,NEU,787,5,8,0,0
+9,In-house,BACRS_lambda_max=0.05,20261021,blur,LYM,2,627,12,0,7
+9,In-house,BACRS_lambda_max=0.05,20261021,blur,MON,5,15,263,0,1
+9,In-house,BACRS_lambda_max=0.05,20261021,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,20261021,blur,BAS,1,14,1,0,44
+9,In-house,BACRS_lambda_max=0.05,3407,clean,NEU,787,7,6,0,0
+9,In-house,BACRS_lambda_max=0.05,3407,clean,LYM,2,621,19,0,6
+9,In-house,BACRS_lambda_max=0.05,3407,clean,MON,6,16,261,0,1
+9,In-house,BACRS_lambda_max=0.05,3407,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,3407,clean,BAS,1,18,0,0,41
+9,In-house,BACRS_lambda_max=0.05,3407,blur,NEU,787,7,6,0,0
+9,In-house,BACRS_lambda_max=0.05,3407,blur,LYM,3,622,16,0,7
+9,In-house,BACRS_lambda_max=0.05,3407,blur,MON,6,17,260,0,1
+9,In-house,BACRS_lambda_max=0.05,3407,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,3407,blur,BAS,1,18,0,0,41
+9,In-house,BACRS_lambda_max=0.05,20261121,clean,NEU,787,6,6,0,1
+9,In-house,BACRS_lambda_max=0.05,20261121,clean,LYM,2,621,14,0,11
+9,In-house,BACRS_lambda_max=0.05,20261121,clean,MON,4,13,266,0,1
+9,In-house,BACRS_lambda_max=0.05,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,20261121,clean,BAS,0,14,0,0,46
+9,In-house,BACRS_lambda_max=0.05,20261121,blur,NEU,786,6,7,0,1
+9,In-house,BACRS_lambda_max=0.05,20261121,blur,LYM,2,623,12,0,11
+9,In-house,BACRS_lambda_max=0.05,20261121,blur,MON,4,17,262,0,1
+9,In-house,BACRS_lambda_max=0.05,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.05,20261121,blur,BAS,0,14,0,0,46
+9,In-house,BACRS_lambda_max=0.5,42,clean,NEU,788,6,6,0,0
+9,In-house,BACRS_lambda_max=0.5,42,clean,LYM,2,628,12,0,6
+9,In-house,BACRS_lambda_max=0.5,42,clean,MON,8,13,262,0,1
+9,In-house,BACRS_lambda_max=0.5,42,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.5,42,clean,BAS,0,13,1,0,46
+9,In-house,BACRS_lambda_max=0.5,42,blur,NEU,789,6,5,0,0
+9,In-house,BACRS_lambda_max=0.5,42,blur,LYM,3,628,12,0,5
+9,In-house,BACRS_lambda_max=0.5,42,blur,MON,8,18,257,0,1
+9,In-house,BACRS_lambda_max=0.5,42,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.5,42,blur,BAS,0,13,1,0,46
+9,In-house,BACRS_lambda_max=0.5,437,clean,NEU,787,6,7,0,0
+9,In-house,BACRS_lambda_max=0.5,437,clean,LYM,2,626,17,0,3
+9,In-house,BACRS_lambda_max=0.5,437,clean,MON,6,10,267,0,1
+9,In-house,BACRS_lambda_max=0.5,437,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.5,437,clean,BAS,0,14,1,0,45
+9,In-house,BACRS_lambda_max=0.5,437,blur,NEU,787,7,6,0,0
+9,In-house,BACRS_lambda_max=0.5,437,blur,LYM,3,627,14,0,4
+9,In-house,BACRS_lambda_max=0.5,437,blur,MON,7,12,264,0,1
+9,In-house,BACRS_lambda_max=0.5,437,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.5,437,blur,BAS,0,15,0,0,45
+9,In-house,BACRS_lambda_max=0.5,20261021,clean,NEU,787,5,8,0,0
+9,In-house,BACRS_lambda_max=0.5,20261021,clean,LYM,1,626,14,0,7
+9,In-house,BACRS_lambda_max=0.5,20261021,clean,MON,4,20,259,0,1
+9,In-house,BACRS_lambda_max=0.5,20261021,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.5,20261021,clean,BAS,0,14,1,0,45
+9,In-house,BACRS_lambda_max=0.5,20261021,blur,NEU,788,4,8,0,0
+9,In-house,BACRS_lambda_max=0.5,20261021,blur,LYM,2,626,13,0,7
+9,In-house,BACRS_lambda_max=0.5,20261021,blur,MON,4,19,260,0,1
+9,In-house,BACRS_lambda_max=0.5,20261021,blur,EOS,1,0,0,91,0
+9,In-house,BACRS_lambda_max=0.5,20261021,blur,BAS,0,14,1,0,45
+9,In-house,BACRS_lambda_max=0.5,3407,clean,NEU,789,4,7,0,0
+9,In-house,BACRS_lambda_max=0.5,3407,clean,LYM,3,628,14,0,3
+9,In-house,BACRS_lambda_max=0.5,3407,clean,MON,5,15,263,0,1
+9,In-house,BACRS_lambda_max=0.5,3407,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.5,3407,clean,BAS,0,18,0,0,42
+9,In-house,BACRS_lambda_max=0.5,3407,blur,NEU,789,4,7,0,0
+9,In-house,BACRS_lambda_max=0.5,3407,blur,LYM,2,629,12,0,5
+9,In-house,BACRS_lambda_max=0.5,3407,blur,MON,5,16,262,0,1
+9,In-house,BACRS_lambda_max=0.5,3407,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.5,3407,blur,BAS,0,18,0,0,42
+9,In-house,BACRS_lambda_max=0.5,20261121,clean,NEU,788,7,5,0,0
+9,In-house,BACRS_lambda_max=0.5,20261121,clean,LYM,3,628,13,0,4
+9,In-house,BACRS_lambda_max=0.5,20261121,clean,MON,5,13,265,0,1
+9,In-house,BACRS_lambda_max=0.5,20261121,clean,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.5,20261121,clean,BAS,0,16,0,0,44
+9,In-house,BACRS_lambda_max=0.5,20261121,blur,NEU,787,8,5,0,0
+9,In-house,BACRS_lambda_max=0.5,20261121,blur,LYM,4,624,14,0,6
+9,In-house,BACRS_lambda_max=0.5,20261121,blur,MON,5,15,263,0,1
+9,In-house,BACRS_lambda_max=0.5,20261121,blur,EOS,0,0,0,92,0
+9,In-house,BACRS_lambda_max=0.5,20261121,blur,BAS,0,15,0,0,45
+10,Raabin-WBC,Bicubic + BACRS,42,clean,NEU,2592,4,5,59,0
+10,Raabin-WBC,Bicubic + BACRS,42,clean,LYM,0,1025,7,2,0
+10,Raabin-WBC,Bicubic + BACRS,42,clean,MON,2,10,222,0,0
+10,Raabin-WBC,Bicubic + BACRS,42,clean,EOS,3,1,0,318,0
+10,Raabin-WBC,Bicubic + BACRS,42,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Bicubic + BACRS,42,blur,NEU,2595,3,8,54,0
+10,Raabin-WBC,Bicubic + BACRS,42,blur,LYM,0,1024,9,1,0
+10,Raabin-WBC,Bicubic + BACRS,42,blur,MON,6,14,213,0,1
+10,Raabin-WBC,Bicubic + BACRS,42,blur,EOS,3,1,0,318,0
+10,Raabin-WBC,Bicubic + BACRS,42,blur,BAS,0,0,0,0,89
+10,Raabin-WBC,Bicubic + BACRS,437,clean,NEU,2582,2,4,72,0
+10,Raabin-WBC,Bicubic + BACRS,437,clean,LYM,1,1025,7,1,0
+10,Raabin-WBC,Bicubic + BACRS,437,clean,MON,4,15,215,0,0
+10,Raabin-WBC,Bicubic + BACRS,437,clean,EOS,3,1,0,318,0
+10,Raabin-WBC,Bicubic + BACRS,437,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Bicubic + BACRS,437,blur,NEU,2576,2,6,76,0
+10,Raabin-WBC,Bicubic + BACRS,437,blur,LYM,0,1025,7,2,0
+10,Raabin-WBC,Bicubic + BACRS,437,blur,MON,4,14,215,0,1
+10,Raabin-WBC,Bicubic + BACRS,437,blur,EOS,3,1,0,318,0
+10,Raabin-WBC,Bicubic + BACRS,437,blur,BAS,0,0,0,0,89
+10,Raabin-WBC,Bicubic + BACRS,20261021,clean,NEU,2582,1,9,68,0
+10,Raabin-WBC,Bicubic + BACRS,20261021,clean,LYM,0,1027,6,1,0
+10,Raabin-WBC,Bicubic + BACRS,20261021,clean,MON,4,16,214,0,0
+10,Raabin-WBC,Bicubic + BACRS,20261021,clean,EOS,2,0,1,319,0
+10,Raabin-WBC,Bicubic + BACRS,20261021,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Bicubic + BACRS,20261021,blur,NEU,2585,3,9,63,0
+10,Raabin-WBC,Bicubic + BACRS,20261021,blur,LYM,0,1027,6,1,0
+10,Raabin-WBC,Bicubic + BACRS,20261021,blur,MON,7,19,208,0,0
+10,Raabin-WBC,Bicubic + BACRS,20261021,blur,EOS,2,0,1,319,0
+10,Raabin-WBC,Bicubic + BACRS,20261021,blur,BAS,0,0,0,0,89
+10,Raabin-WBC,Bicubic + BACRS,3407,clean,NEU,2603,2,4,51,0
+10,Raabin-WBC,Bicubic + BACRS,3407,clean,LYM,1,1021,11,1,0
+10,Raabin-WBC,Bicubic + BACRS,3407,clean,MON,5,8,221,0,0
+10,Raabin-WBC,Bicubic + BACRS,3407,clean,EOS,4,1,0,317,0
+10,Raabin-WBC,Bicubic + BACRS,3407,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Bicubic + BACRS,3407,blur,NEU,2608,2,7,43,0
+10,Raabin-WBC,Bicubic + BACRS,3407,blur,LYM,1,1020,12,1,0
+10,Raabin-WBC,Bicubic + BACRS,3407,blur,MON,6,7,221,0,0
+10,Raabin-WBC,Bicubic + BACRS,3407,blur,EOS,5,1,0,316,0
+10,Raabin-WBC,Bicubic + BACRS,3407,blur,BAS,0,0,0,0,89
+10,Raabin-WBC,Bicubic + BACRS,20261121,clean,NEU,2598,4,5,53,0
+10,Raabin-WBC,Bicubic + BACRS,20261121,clean,LYM,0,1025,8,1,0
+10,Raabin-WBC,Bicubic + BACRS,20261121,clean,MON,3,14,217,0,0
+10,Raabin-WBC,Bicubic + BACRS,20261121,clean,EOS,3,1,0,318,0
+10,Raabin-WBC,Bicubic + BACRS,20261121,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Bicubic + BACRS,20261121,blur,NEU,2600,5,9,46,0
+10,Raabin-WBC,Bicubic + BACRS,20261121,blur,LYM,0,1026,7,1,0
+10,Raabin-WBC,Bicubic + BACRS,20261121,blur,MON,5,12,217,0,0
+10,Raabin-WBC,Bicubic + BACRS,20261121,blur,EOS,3,0,0,319,0
+10,Raabin-WBC,Bicubic + BACRS,20261121,blur,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,clean,NEU,2616,1,1,42,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,clean,LYM,5,1019,9,1,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,clean,MON,10,6,217,1,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,clean,EOS,4,0,0,318,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,blur,NEU,2611,3,2,44,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,blur,LYM,7,1020,7,0,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,blur,MON,10,8,215,1,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,blur,EOS,3,0,0,319,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,42,blur,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,clean,NEU,2590,3,6,61,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,clean,LYM,2,1018,12,2,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,clean,MON,5,7,222,0,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,clean,EOS,3,0,0,319,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,blur,NEU,2571,3,20,66,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,blur,LYM,3,1018,11,2,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,blur,MON,3,8,223,0,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,blur,EOS,3,1,0,318,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,437,blur,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,clean,NEU,2585,2,4,69,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,clean,LYM,2,1020,11,1,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,clean,MON,5,9,220,0,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,clean,EOS,3,0,0,319,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,blur,NEU,2581,4,4,71,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,blur,LYM,1,1021,11,1,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,blur,MON,6,11,217,0,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,blur,EOS,4,0,0,318,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261021,blur,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,clean,NEU,2608,3,3,46,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,clean,LYM,0,1024,9,1,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,clean,MON,3,12,217,1,1
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,clean,EOS,4,0,0,318,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,blur,NEU,2603,4,6,47,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,blur,LYM,0,1025,8,1,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,blur,MON,3,16,213,1,1
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,blur,EOS,3,0,0,319,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,3407,blur,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,clean,NEU,2603,3,2,52,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,clean,LYM,0,1030,3,1,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,clean,MON,2,12,220,0,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,clean,EOS,2,0,0,320,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,clean,BAS,0,0,0,0,89
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,blur,NEU,2587,5,1,67,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,blur,LYM,0,1027,6,1,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,blur,MON,3,14,217,0,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,blur,EOS,3,0,0,319,0
+10,Raabin-WBC,Frozen SwinIR + BACRS,20261121,blur,BAS,0,0,0,0,89
+10,In-house,Bicubic + BACRS,42,clean,NEU,788,7,5,0,0
+10,In-house,Bicubic + BACRS,42,clean,LYM,2,631,11,0,4
+10,In-house,Bicubic + BACRS,42,clean,MON,7,16,260,0,1
+10,In-house,Bicubic + BACRS,42,clean,EOS,0,0,0,92,0
+10,In-house,Bicubic + BACRS,42,clean,BAS,0,14,1,0,45
+10,In-house,Bicubic + BACRS,42,blur,NEU,787,7,6,0,0
+10,In-house,Bicubic + BACRS,42,blur,LYM,2,629,11,0,6
+10,In-house,Bicubic + BACRS,42,blur,MON,7,17,259,0,1
+10,In-house,Bicubic + BACRS,42,blur,EOS,0,0,0,92,0
+10,In-house,Bicubic + BACRS,42,blur,BAS,0,14,1,0,45
+10,In-house,Bicubic + BACRS,20261021,clean,NEU,785,6,8,0,1
+10,In-house,Bicubic + BACRS,20261021,clean,LYM,1,634,10,0,3
+10,In-house,Bicubic + BACRS,20261021,clean,MON,4,20,259,0,1
+10,In-house,Bicubic + BACRS,20261021,clean,EOS,0,0,0,92,0
+10,In-house,Bicubic + BACRS,20261021,clean,BAS,0,15,1,0,44
+10,In-house,Bicubic + BACRS,20261021,blur,NEU,788,5,6,0,1
+10,In-house,Bicubic + BACRS,20261021,blur,LYM,3,625,15,0,5
+10,In-house,Bicubic + BACRS,20261021,blur,MON,4,17,262,0,1
+10,In-house,Bicubic + BACRS,20261021,blur,EOS,0,0,0,92,0
+10,In-house,Bicubic + BACRS,20261021,blur,BAS,0,15,1,0,44
+10,In-house,Bicubic + BACRS,3407,clean,NEU,789,5,6,0,0
+10,In-house,Bicubic + BACRS,3407,clean,LYM,3,628,11,0,6
+10,In-house,Bicubic + BACRS,3407,clean,MON,7,17,259,0,1
+10,In-house,Bicubic + BACRS,3407,clean,EOS,0,0,0,92,0
+10,In-house,Bicubic + BACRS,3407,clean,BAS,1,14,0,0,45
+10,In-house,Bicubic + BACRS,3407,blur,NEU,790,5,5,0,0
+10,In-house,Bicubic + BACRS,3407,blur,LYM,3,627,10,0,8
+10,In-house,Bicubic + BACRS,3407,blur,MON,8,18,257,0,1
+10,In-house,Bicubic + BACRS,3407,blur,EOS,0,0,0,92,0
+10,In-house,Bicubic + BACRS,3407,blur,BAS,1,13,0,0,46
+10,In-house,Bicubic + BACRS,20261121,clean,NEU,786,5,8,0,1
+10,In-house,Bicubic + BACRS,20261121,clean,LYM,3,618,17,0,10
+10,In-house,Bicubic + BACRS,20261121,clean,MON,4,10,269,0,1
+10,In-house,Bicubic + BACRS,20261121,clean,EOS,0,0,0,92,0
+10,In-house,Bicubic + BACRS,20261121,clean,BAS,0,13,1,0,46
+10,In-house,Bicubic + BACRS,20261121,blur,NEU,789,5,5,0,1
+10,In-house,Bicubic + BACRS,20261121,blur,LYM,4,621,15,0,8
+10,In-house,Bicubic + BACRS,20261121,blur,MON,6,12,265,0,1
+10,In-house,Bicubic + BACRS,20261121,blur,EOS,0,0,0,92,0
+10,In-house,Bicubic + BACRS,20261121,blur,BAS,0,14,1,0,45
+10,In-house,Frozen SwinIR + BACRS,42,clean,NEU,792,5,3,0,0
+10,In-house,Frozen SwinIR + BACRS,42,clean,LYM,2,632,11,0,3
+10,In-house,Frozen SwinIR + BACRS,42,clean,MON,8,18,257,0,1
+10,In-house,Frozen SwinIR + BACRS,42,clean,EOS,0,0,0,92,0
+10,In-house,Frozen SwinIR + BACRS,42,clean,BAS,0,16,0,0,44
+10,In-house,Frozen SwinIR + BACRS,42,blur,NEU,792,5,3,0,0
+10,In-house,Frozen SwinIR + BACRS,42,blur,LYM,4,629,11,0,4
+10,In-house,Frozen SwinIR + BACRS,42,blur,MON,8,20,255,0,1
+10,In-house,Frozen SwinIR + BACRS,42,blur,EOS,0,0,0,92,0
+10,In-house,Frozen SwinIR + BACRS,42,blur,BAS,0,15,0,0,45
+10,In-house,Frozen SwinIR + BACRS,437,clean,NEU,788,5,7,0,0
+10,In-house,Frozen SwinIR + BACRS,437,clean,LYM,4,628,12,0,4
+10,In-house,Frozen SwinIR + BACRS,437,clean,MON,6,12,265,0,1
+10,In-house,Frozen SwinIR + BACRS,437,clean,EOS,0,0,0,92,0
+10,In-house,Frozen SwinIR + BACRS,437,clean,BAS,0,20,0,0,40
+10,In-house,Frozen SwinIR + BACRS,437,blur,NEU,792,4,4,0,0
+10,In-house,Frozen SwinIR + BACRS,437,blur,LYM,4,627,13,0,4
+10,In-house,Frozen SwinIR + BACRS,437,blur,MON,7,14,262,0,1
+10,In-house,Frozen SwinIR + BACRS,437,blur,EOS,1,0,0,91,0
+10,In-house,Frozen SwinIR + BACRS,437,blur,BAS,0,18,1,0,41
+10,In-house,Frozen SwinIR + BACRS,20261021,clean,NEU,787,5,8,0,0
+10,In-house,Frozen SwinIR + BACRS,20261021,clean,LYM,2,628,15,0,3
+10,In-house,Frozen SwinIR + BACRS,20261021,clean,MON,5,15,263,0,1
+10,In-house,Frozen SwinIR + BACRS,20261021,clean,EOS,0,0,0,92,0
+10,In-house,Frozen SwinIR + BACRS,20261021,clean,BAS,0,17,0,0,43
+10,In-house,Frozen SwinIR + BACRS,20261021,blur,NEU,786,6,8,0,0
+10,In-house,Frozen SwinIR + BACRS,20261021,blur,LYM,2,623,20,0,3
+10,In-house,Frozen SwinIR + BACRS,20261021,blur,MON,8,15,260,0,1
+10,In-house,Frozen SwinIR + BACRS,20261021,blur,EOS,0,0,0,92,0
+10,In-house,Frozen SwinIR + BACRS,20261021,blur,BAS,0,17,0,0,43
+10,In-house,Frozen SwinIR + BACRS,3407,clean,NEU,790,6,4,0,0
+10,In-house,Frozen SwinIR + BACRS,3407,clean,LYM,3,629,12,0,4
+10,In-house,Frozen SwinIR + BACRS,3407,clean,MON,9,17,257,0,1
+10,In-house,Frozen SwinIR + BACRS,3407,clean,EOS,0,0,0,92,0
+10,In-house,Frozen SwinIR + BACRS,3407,clean,BAS,1,17,1,0,41
+10,In-house,Frozen SwinIR + BACRS,3407,blur,NEU,790,6,4,0,0
+10,In-house,Frozen SwinIR + BACRS,3407,blur,LYM,3,625,13,0,7
+10,In-house,Frozen SwinIR + BACRS,3407,blur,MON,7,16,260,0,1
+10,In-house,Frozen SwinIR + BACRS,3407,blur,EOS,0,0,0,92,0
+10,In-house,Frozen SwinIR + BACRS,3407,blur,BAS,1,16,1,0,42
+10,In-house,Frozen SwinIR + BACRS,20261121,clean,NEU,790,4,6,0,0
+10,In-house,Frozen SwinIR + BACRS,20261121,clean,LYM,3,625,16,0,4
+10,In-house,Frozen SwinIR + BACRS,20261121,clean,MON,7,10,266,0,1
+10,In-house,Frozen SwinIR + BACRS,20261121,clean,EOS,0,0,0,92,0
+10,In-house,Frozen SwinIR + BACRS,20261121,clean,BAS,0,13,1,1,45
+10,In-house,Frozen SwinIR + BACRS,20261121,blur,NEU,791,4,5,0,0
+10,In-house,Frozen SwinIR + BACRS,20261121,blur,LYM,3,624,17,0,4
+10,In-house,Frozen SwinIR + BACRS,20261121,blur,MON,7,12,264,0,1
+10,In-house,Frozen SwinIR + BACRS,20261121,blur,EOS,0,0,0,92,0
+10,In-house,Frozen SwinIR + BACRS,20261121,blur,BAS,0,15,1,1,43
+10,PBC,Bicubic + BACRS,42,clean,NEU,1009,0,1,0,1
+10,PBC,Bicubic + BACRS,42,clean,LYM,1,361,5,0,0
+10,PBC,Bicubic + BACRS,42,clean,MON,0,1,444,0,0
+10,PBC,Bicubic + BACRS,42,clean,EOS,0,0,0,927,0
+10,PBC,Bicubic + BACRS,42,clean,BAS,1,0,0,0,348
+10,PBC,Bicubic + BACRS,42,blur,NEU,1010,0,1,0,0
+10,PBC,Bicubic + BACRS,42,blur,LYM,1,360,6,0,0
+10,PBC,Bicubic + BACRS,42,blur,MON,1,1,443,0,0
+10,PBC,Bicubic + BACRS,42,blur,EOS,1,0,0,926,0
+10,PBC,Bicubic + BACRS,42,blur,BAS,1,0,0,0,348
+10,PBC,Bicubic + BACRS,437,clean,NEU,1009,0,1,0,1
+10,PBC,Bicubic + BACRS,437,clean,LYM,0,363,4,0,0
+10,PBC,Bicubic + BACRS,437,clean,MON,0,1,444,0,0
+10,PBC,Bicubic + BACRS,437,clean,EOS,1,0,0,926,0
+10,PBC,Bicubic + BACRS,437,clean,BAS,1,0,0,0,348
+10,PBC,Bicubic + BACRS,437,blur,NEU,1009,0,2,0,0
+10,PBC,Bicubic + BACRS,437,blur,LYM,0,365,2,0,0
+10,PBC,Bicubic + BACRS,437,blur,MON,0,2,443,0,0
+10,PBC,Bicubic + BACRS,437,blur,EOS,1,0,0,926,0
+10,PBC,Bicubic + BACRS,437,blur,BAS,1,0,0,0,348
+10,PBC,Bicubic + BACRS,20261021,clean,NEU,1010,0,1,0,0
+10,PBC,Bicubic + BACRS,20261021,clean,LYM,0,363,4,0,0
+10,PBC,Bicubic + BACRS,20261021,clean,MON,1,1,443,0,0
+10,PBC,Bicubic + BACRS,20261021,clean,EOS,2,0,0,925,0
+10,PBC,Bicubic + BACRS,20261021,clean,BAS,0,1,1,0,347
+10,PBC,Bicubic + BACRS,20261021,blur,NEU,1009,0,1,0,1
+10,PBC,Bicubic + BACRS,20261021,blur,LYM,0,363,4,0,0
+10,PBC,Bicubic + BACRS,20261021,blur,MON,1,1,442,0,1
+10,PBC,Bicubic + BACRS,20261021,blur,EOS,2,0,0,925,0
+10,PBC,Bicubic + BACRS,20261021,blur,BAS,0,1,0,0,348
+10,PBC,Bicubic + BACRS,3407,clean,NEU,1008,0,3,0,0
+10,PBC,Bicubic + BACRS,3407,clean,LYM,0,360,7,0,0
+10,PBC,Bicubic + BACRS,3407,clean,MON,0,1,444,0,0
+10,PBC,Bicubic + BACRS,3407,clean,EOS,1,0,0,926,0
+10,PBC,Bicubic + BACRS,3407,clean,BAS,0,1,1,0,347
+10,PBC,Bicubic + BACRS,3407,blur,NEU,1009,0,2,0,0
+10,PBC,Bicubic + BACRS,3407,blur,LYM,0,364,3,0,0
+10,PBC,Bicubic + BACRS,3407,blur,MON,0,1,444,0,0
+10,PBC,Bicubic + BACRS,3407,blur,EOS,1,0,0,926,0
+10,PBC,Bicubic + BACRS,3407,blur,BAS,0,1,1,0,347
+10,PBC,Bicubic + BACRS,20261121,clean,NEU,1009,0,2,0,0
+10,PBC,Bicubic + BACRS,20261121,clean,LYM,1,361,5,0,0
+10,PBC,Bicubic + BACRS,20261121,clean,MON,1,1,443,0,0
+10,PBC,Bicubic + BACRS,20261121,clean,EOS,2,0,0,925,0
+10,PBC,Bicubic + BACRS,20261121,clean,BAS,0,1,1,0,347
+10,PBC,Bicubic + BACRS,20261121,blur,NEU,1007,0,2,1,1
+10,PBC,Bicubic + BACRS,20261121,blur,LYM,1,361,5,0,0
+10,PBC,Bicubic + BACRS,20261121,blur,MON,0,1,443,0,1
+10,PBC,Bicubic + BACRS,20261121,blur,EOS,2,0,0,925,0
+10,PBC,Bicubic + BACRS,20261121,blur,BAS,0,1,1,0,347
+10,PBC,Frozen SwinIR + BACRS,42,clean,NEU,1009,0,2,0,0
+10,PBC,Frozen SwinIR + BACRS,42,clean,LYM,0,362,5,0,0
+10,PBC,Frozen SwinIR + BACRS,42,clean,MON,0,1,444,0,0
+10,PBC,Frozen SwinIR + BACRS,42,clean,EOS,0,0,0,927,0
+10,PBC,Frozen SwinIR + BACRS,42,clean,BAS,1,0,1,0,347
+10,PBC,Frozen SwinIR + BACRS,42,blur,NEU,1009,0,2,0,0
+10,PBC,Frozen SwinIR + BACRS,42,blur,LYM,1,361,5,0,0
+10,PBC,Frozen SwinIR + BACRS,42,blur,MON,1,1,443,0,0
+10,PBC,Frozen SwinIR + BACRS,42,blur,EOS,1,0,0,926,0
+10,PBC,Frozen SwinIR + BACRS,42,blur,BAS,0,0,2,0,347
+10,PBC,Frozen SwinIR + BACRS,437,clean,NEU,1009,0,2,0,0
+10,PBC,Frozen SwinIR + BACRS,437,clean,LYM,1,362,3,0,1
+10,PBC,Frozen SwinIR + BACRS,437,clean,MON,0,1,444,0,0
+10,PBC,Frozen SwinIR + BACRS,437,clean,EOS,0,0,0,926,1
+10,PBC,Frozen SwinIR + BACRS,437,clean,BAS,0,0,1,0,348
+10,PBC,Frozen SwinIR + BACRS,437,blur,NEU,1009,0,2,0,0
+10,PBC,Frozen SwinIR + BACRS,437,blur,LYM,1,364,2,0,0
+10,PBC,Frozen SwinIR + BACRS,437,blur,MON,0,1,444,0,0
+10,PBC,Frozen SwinIR + BACRS,437,blur,EOS,1,0,0,923,3
+10,PBC,Frozen SwinIR + BACRS,437,blur,BAS,0,0,0,0,349
+10,PBC,Frozen SwinIR + BACRS,20261021,clean,NEU,1010,0,1,0,0
+10,PBC,Frozen SwinIR + BACRS,20261021,clean,LYM,0,364,2,0,1
+10,PBC,Frozen SwinIR + BACRS,20261021,clean,MON,2,1,442,0,0
+10,PBC,Frozen SwinIR + BACRS,20261021,clean,EOS,0,0,0,927,0
+10,PBC,Frozen SwinIR + BACRS,20261021,clean,BAS,0,0,1,0,348
+10,PBC,Frozen SwinIR + BACRS,20261021,blur,NEU,1007,0,2,0,2
+10,PBC,Frozen SwinIR + BACRS,20261021,blur,LYM,0,365,2,0,0
+10,PBC,Frozen SwinIR + BACRS,20261021,blur,MON,1,1,442,0,1
+10,PBC,Frozen SwinIR + BACRS,20261021,blur,EOS,1,0,0,926,0
+10,PBC,Frozen SwinIR + BACRS,20261021,blur,BAS,0,1,1,0,347
+10,PBC,Frozen SwinIR + BACRS,3407,clean,NEU,1009,0,1,0,1
+10,PBC,Frozen SwinIR + BACRS,3407,clean,LYM,0,364,3,0,0
+10,PBC,Frozen SwinIR + BACRS,3407,clean,MON,0,1,444,0,0
+10,PBC,Frozen SwinIR + BACRS,3407,clean,EOS,1,0,0,926,0
+10,PBC,Frozen SwinIR + BACRS,3407,clean,BAS,0,0,0,0,349
+10,PBC,Frozen SwinIR + BACRS,3407,blur,NEU,1008,0,1,0,2
+10,PBC,Frozen SwinIR + BACRS,3407,blur,LYM,0,363,4,0,0
+10,PBC,Frozen SwinIR + BACRS,3407,blur,MON,0,1,444,0,0
+10,PBC,Frozen SwinIR + BACRS,3407,blur,EOS,1,0,0,926,0
+10,PBC,Frozen SwinIR + BACRS,3407,blur,BAS,0,1,0,0,348
+10,PBC,Frozen SwinIR + BACRS,20261121,clean,NEU,1009,0,1,0,1
+10,PBC,Frozen SwinIR + BACRS,20261121,clean,LYM,1,363,3,0,0
+10,PBC,Frozen SwinIR + BACRS,20261121,clean,MON,2,1,442,0,0
+10,PBC,Frozen SwinIR + BACRS,20261121,clean,EOS,2,0,0,925,0
+10,PBC,Frozen SwinIR + BACRS,20261121,clean,BAS,0,0,0,0,349
+10,PBC,Frozen SwinIR + BACRS,20261121,blur,NEU,1009,0,2,0,0
+10,PBC,Frozen SwinIR + BACRS,20261121,blur,LYM,0,364,3,0,0
+10,PBC,Frozen SwinIR + BACRS,20261121,blur,MON,1,2,442,0,0
+10,PBC,Frozen SwinIR + BACRS,20261121,blur,EOS,1,0,0,926,0
+10,PBC,Frozen SwinIR + BACRS,20261121,blur,BAS,0,1,1,0,347
