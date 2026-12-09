@@ -1,7 +1,7 @@
 """Compute BACRS study estimates from the supplementary CSVs (Python 3.10+, NumPy)."""
 import argparse
 import csv
-from collections import Counter, defaultdict
+from collections import defaultdict
 from itertools import product
 import json
 from math import comb, sqrt
@@ -142,8 +142,17 @@ def study(directory):
             v=paired([vals[d,m1,i]-vals[d,m0,i] for i in SEEDS])
             pairs.append(dict(table=n,dataset=d,contrast=m1+" minus "+m0,mean=v["mean"],sd=v["sd"],ci=v["ci"]))
     results["additional_pairs"]=pairs
-    counts=Counter((r.get("comparison_table",r.get("source_table")),r["dataset"]) for r in s[11] if r["true_class"]==CLASSES[0])
-    results["matrix_counts"]=[dict(table=n,dataset=d,matrices=v) for (n,d),v in counts.items()]
+    confusion = matrices(s[11])
+    control_recall = []
+    for method, condition in product(("Clark-style fusion", "Focal DS"), CONDITIONS):
+        fitted = [confusion["In-house", method, seed, condition] for seed in SEEDS]
+        for i, label in enumerate(CLASSES):
+            correct = [int(m[i, i]) for m in fitted]
+            support = [int(m[i].sum()) for m in fitted]
+            control_recall.append(dict(method=method, condition=condition, true_class=label,
+                n_seeds=len(fitted), cells_per_seed=support[0], correct_across_seeds=sum(correct),
+                mean_recall_percent=mean(100*n/d for n,d in zip(correct, support))))
+    results["inhouse_control_recall"] = control_recall
     results["pbc_cell_pairs"]=pbc_cell_outcomes(s[13])
     return results
 

@@ -39,13 +39,14 @@ For Clark fusion, the reference probabilities are smoothed with ε = 0.1 before 
 
 The [results directory](results/) contains the CSVs for Supplementary Tables S1–S13. Table S1 gives the five paired scores for ordinary training and BACRS. Table S3 gives the four other main objectives. The three-dataset reference-fold counts in Table S14 are in [splits/fold_counts.csv](splits/fold_counts.csv).
 
-From the repository root, use Python 3.10 or later with NumPy. These commands print the primary comparison, the twelve component comparisons, the additional controls and the sensitivity analysis.
+From the repository root, use Python 3.10 or later with NumPy. These commands print the primary comparison, the twelve component comparisons, the additional controls, the sensitivity analysis and the class recalls in Table S11.
 
 ~~~sh
 python analysis/analyze_results.py --data-dir results --section primary
 python analysis/analyze_results.py --data-dir results --section components
 python analysis/analyze_results.py --data-dir results --section control_differences
 python analysis/analyze_results.py --data-dir results --section sensitivity_contrasts
+python analysis/analyze_results.py --data-dir results --section inhouse_control_recall
 ~~~
 
 Omit the section argument to print all result groups. To reproduce Figures 6 and 7, install Matplotlib and run the plotting script.
