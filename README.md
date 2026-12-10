@@ -39,7 +39,7 @@ For Clark fusion, the reference probabilities are smoothed with ε = 0.1 before 
 
 The [results directory](results/) contains the CSVs for Supplementary Tables S1–S13. Table S1 gives the five paired scores for ordinary training and BACRS. Table S3 gives the four other main objectives. The three-dataset reference-fold counts in Table S14 are in [splits/fold_counts.csv](splits/fold_counts.csv).
 
-Table S5 reports five paired training seeds under both input conditions for each dataset. The PBC confusion counts reproduce the Table S1 scores after averaging both conditions. The in-house and Raabin-WBC counts are a separate descriptive analysis. For both datasets, the BACRS macro-F1 scores calculated from the counts for seeds 42 and 437 differ from Table S1. Use Table S1 for the primary comparisons and Table S5 for class-specific recall.
+Table S5 contains the confusion counts for standard SwinIR–ViT training and BACRS for each dataset, training seed and input condition. To reproduce the scores in Table S1, calculate F1 separately for each of the five classes, average the class scores within each condition and then give the two conditions equal weight. Table 4 reports the mean and sample standard deviation of the error counts and class recalls across the five seeds.
 
 From the repository root, use Python 3.10 or later with NumPy. These commands print the primary comparison, class-specific metrics in Table S5, the twelve component comparisons, the additional controls, the sensitivity analysis and the class recalls in Table S11.
 

@@ -104,40 +104,40 @@ Raabin-WBC,42,clean,SwinIR-ViT,LYM,0,1027,5,2,0,Descriptive class-specific analy
 Raabin-WBC,42,clean,SwinIR-ViT,MON,2,12,220,0,0,Descriptive class-specific analysis
 Raabin-WBC,42,clean,SwinIR-ViT,EOS,3,0,0,319,0,Descriptive class-specific analysis
 Raabin-WBC,42,clean,SwinIR-ViT,BAS,0,0,0,0,89,Descriptive class-specific analysis
-Raabin-WBC,42,clean,SwinIR-ViT + BACRS,NEU,2587,5,3,65,0,Descriptive class-specific analysis
-Raabin-WBC,42,clean,SwinIR-ViT + BACRS,LYM,1,1023,8,2,0,Descriptive class-specific analysis
-Raabin-WBC,42,clean,SwinIR-ViT + BACRS,MON,1,10,222,1,0,Descriptive class-specific analysis
-Raabin-WBC,42,clean,SwinIR-ViT + BACRS,EOS,2,0,0,320,0,Descriptive class-specific analysis
+Raabin-WBC,42,clean,SwinIR-ViT + BACRS,NEU,2610,3,3,44,0,Descriptive class-specific analysis
+Raabin-WBC,42,clean,SwinIR-ViT + BACRS,LYM,2,1026,4,2,0,Descriptive class-specific analysis
+Raabin-WBC,42,clean,SwinIR-ViT + BACRS,MON,3,12,218,1,0,Descriptive class-specific analysis
+Raabin-WBC,42,clean,SwinIR-ViT + BACRS,EOS,4,0,0,318,0,Descriptive class-specific analysis
 Raabin-WBC,42,clean,SwinIR-ViT + BACRS,BAS,0,0,0,0,89,Descriptive class-specific analysis
 Raabin-WBC,42,blur,SwinIR-ViT,NEU,2597,6,3,54,0,Descriptive class-specific analysis
 Raabin-WBC,42,blur,SwinIR-ViT,LYM,2,1025,5,2,0,Descriptive class-specific analysis
 Raabin-WBC,42,blur,SwinIR-ViT,MON,3,11,220,0,0,Descriptive class-specific analysis
 Raabin-WBC,42,blur,SwinIR-ViT,EOS,3,0,0,319,0,Descriptive class-specific analysis
 Raabin-WBC,42,blur,SwinIR-ViT,BAS,0,0,0,0,89,Descriptive class-specific analysis
-Raabin-WBC,42,blur,SwinIR-ViT + BACRS,NEU,2597,5,3,55,0,Descriptive class-specific analysis
-Raabin-WBC,42,blur,SwinIR-ViT + BACRS,LYM,1,1024,7,2,0,Descriptive class-specific analysis
-Raabin-WBC,42,blur,SwinIR-ViT + BACRS,MON,1,11,220,1,1,Descriptive class-specific analysis
-Raabin-WBC,42,blur,SwinIR-ViT + BACRS,EOS,2,0,0,320,0,Descriptive class-specific analysis
+Raabin-WBC,42,blur,SwinIR-ViT + BACRS,NEU,2615,3,3,39,0,Descriptive class-specific analysis
+Raabin-WBC,42,blur,SwinIR-ViT + BACRS,LYM,2,1025,4,3,0,Descriptive class-specific analysis
+Raabin-WBC,42,blur,SwinIR-ViT + BACRS,MON,3,12,217,1,1,Descriptive class-specific analysis
+Raabin-WBC,42,blur,SwinIR-ViT + BACRS,EOS,4,0,0,318,0,Descriptive class-specific analysis
 Raabin-WBC,42,blur,SwinIR-ViT + BACRS,BAS,0,0,0,0,89,Descriptive class-specific analysis
 Raabin-WBC,437,clean,SwinIR-ViT,NEU,2591,5,3,61,0,Descriptive class-specific analysis
 Raabin-WBC,437,clean,SwinIR-ViT,LYM,2,1020,11,1,0,Descriptive class-specific analysis
 Raabin-WBC,437,clean,SwinIR-ViT,MON,2,6,226,0,0,Descriptive class-specific analysis
 Raabin-WBC,437,clean,SwinIR-ViT,EOS,3,0,1,318,0,Descriptive class-specific analysis
 Raabin-WBC,437,clean,SwinIR-ViT,BAS,0,0,0,0,89,Descriptive class-specific analysis
-Raabin-WBC,437,clean,SwinIR-ViT + BACRS,NEU,2611,2,2,45,0,Descriptive class-specific analysis
-Raabin-WBC,437,clean,SwinIR-ViT + BACRS,LYM,1,1024,7,2,0,Descriptive class-specific analysis
-Raabin-WBC,437,clean,SwinIR-ViT + BACRS,MON,3,10,220,0,1,Descriptive class-specific analysis
-Raabin-WBC,437,clean,SwinIR-ViT + BACRS,EOS,3,0,0,319,0,Descriptive class-specific analysis
+Raabin-WBC,437,clean,SwinIR-ViT + BACRS,NEU,2626,3,2,29,0,Descriptive class-specific analysis
+Raabin-WBC,437,clean,SwinIR-ViT + BACRS,LYM,3,1026,4,1,0,Descriptive class-specific analysis
+Raabin-WBC,437,clean,SwinIR-ViT + BACRS,MON,2,11,221,0,0,Descriptive class-specific analysis
+Raabin-WBC,437,clean,SwinIR-ViT + BACRS,EOS,7,0,0,315,0,Descriptive class-specific analysis
 Raabin-WBC,437,clean,SwinIR-ViT + BACRS,BAS,0,0,0,0,89,Descriptive class-specific analysis
 Raabin-WBC,437,blur,SwinIR-ViT,NEU,2602,5,2,51,0,Descriptive class-specific analysis
 Raabin-WBC,437,blur,SwinIR-ViT,LYM,1,1020,12,1,0,Descriptive class-specific analysis
 Raabin-WBC,437,blur,SwinIR-ViT,MON,3,6,225,0,0,Descriptive class-specific analysis
 Raabin-WBC,437,blur,SwinIR-ViT,EOS,4,0,1,317,0,Descriptive class-specific analysis
 Raabin-WBC,437,blur,SwinIR-ViT,BAS,0,0,0,0,89,Descriptive class-specific analysis
-Raabin-WBC,437,blur,SwinIR-ViT + BACRS,NEU,2614,2,2,42,0,Descriptive class-specific analysis
-Raabin-WBC,437,blur,SwinIR-ViT + BACRS,LYM,2,1023,7,2,0,Descriptive class-specific analysis
-Raabin-WBC,437,blur,SwinIR-ViT + BACRS,MON,4,12,217,0,1,Descriptive class-specific analysis
-Raabin-WBC,437,blur,SwinIR-ViT + BACRS,EOS,3,0,0,319,0,Descriptive class-specific analysis
+Raabin-WBC,437,blur,SwinIR-ViT + BACRS,NEU,2630,3,2,25,0,Descriptive class-specific analysis
+Raabin-WBC,437,blur,SwinIR-ViT + BACRS,LYM,3,1025,5,1,0,Descriptive class-specific analysis
+Raabin-WBC,437,blur,SwinIR-ViT + BACRS,MON,5,11,218,0,0,Descriptive class-specific analysis
+Raabin-WBC,437,blur,SwinIR-ViT + BACRS,EOS,7,0,0,315,0,Descriptive class-specific analysis
 Raabin-WBC,437,blur,SwinIR-ViT + BACRS,BAS,0,0,0,0,89,Descriptive class-specific analysis
 Raabin-WBC,20261021,clean,SwinIR-ViT,NEU,2604,6,3,47,0,Descriptive class-specific analysis
 Raabin-WBC,20261021,clean,SwinIR-ViT,LYM,0,1026,7,1,0,Descriptive class-specific analysis
@@ -204,41 +204,41 @@ In-house,42,clean,SwinIR-ViT,LYM,3,626,14,0,5,Descriptive class-specific analysi
 In-house,42,clean,SwinIR-ViT,MON,9,18,256,0,1,Descriptive class-specific analysis
 In-house,42,clean,SwinIR-ViT,EOS,0,0,0,92,0,Descriptive class-specific analysis
 In-house,42,clean,SwinIR-ViT,BAS,1,13,0,0,46,Descriptive class-specific analysis
-In-house,42,clean,SwinIR-ViT + BACRS,NEU,787,6,7,0,0,Descriptive class-specific analysis
-In-house,42,clean,SwinIR-ViT + BACRS,LYM,3,629,11,0,5,Descriptive class-specific analysis
-In-house,42,clean,SwinIR-ViT + BACRS,MON,11,19,253,0,1,Descriptive class-specific analysis
+In-house,42,clean,SwinIR-ViT + BACRS,NEU,787,9,4,0,0,Descriptive class-specific analysis
+In-house,42,clean,SwinIR-ViT + BACRS,LYM,2,628,10,0,8,Descriptive class-specific analysis
+In-house,42,clean,SwinIR-ViT + BACRS,MON,7,11,265,0,1,Descriptive class-specific analysis
 In-house,42,clean,SwinIR-ViT + BACRS,EOS,0,0,0,92,0,Descriptive class-specific analysis
-In-house,42,clean,SwinIR-ViT + BACRS,BAS,1,15,0,0,44,Descriptive class-specific analysis
+In-house,42,clean,SwinIR-ViT + BACRS,BAS,0,12,1,0,47,Descriptive class-specific analysis
 In-house,42,blur,SwinIR-ViT,NEU,787,6,6,0,1,Descriptive class-specific analysis
 In-house,42,blur,SwinIR-ViT,LYM,4,626,13,0,5,Descriptive class-specific analysis
 In-house,42,blur,SwinIR-ViT,MON,9,20,254,0,1,Descriptive class-specific analysis
 In-house,42,blur,SwinIR-ViT,EOS,0,0,0,92,0,Descriptive class-specific analysis
 In-house,42,blur,SwinIR-ViT,BAS,0,13,0,0,47,Descriptive class-specific analysis
-In-house,42,blur,SwinIR-ViT + BACRS,NEU,790,5,5,0,0,Descriptive class-specific analysis
-In-house,42,blur,SwinIR-ViT + BACRS,LYM,5,626,9,0,8,Descriptive class-specific analysis
-In-house,42,blur,SwinIR-ViT + BACRS,MON,9,26,248,0,1,Descriptive class-specific analysis
+In-house,42,blur,SwinIR-ViT + BACRS,NEU,785,8,6,0,1,Descriptive class-specific analysis
+In-house,42,blur,SwinIR-ViT + BACRS,LYM,1,633,9,0,5,Descriptive class-specific analysis
+In-house,42,blur,SwinIR-ViT + BACRS,MON,8,17,258,0,1,Descriptive class-specific analysis
 In-house,42,blur,SwinIR-ViT + BACRS,EOS,0,0,0,92,0,Descriptive class-specific analysis
-In-house,42,blur,SwinIR-ViT + BACRS,BAS,1,15,0,0,44,Descriptive class-specific analysis
+In-house,42,blur,SwinIR-ViT + BACRS,BAS,0,14,0,0,46,Descriptive class-specific analysis
 In-house,437,clean,SwinIR-ViT,NEU,792,5,3,0,0,Descriptive class-specific analysis
 In-house,437,clean,SwinIR-ViT,LYM,4,632,9,0,3,Descriptive class-specific analysis
 In-house,437,clean,SwinIR-ViT,MON,10,15,258,0,1,Descriptive class-specific analysis
 In-house,437,clean,SwinIR-ViT,EOS,1,0,0,91,0,Descriptive class-specific analysis
 In-house,437,clean,SwinIR-ViT,BAS,0,20,0,0,40,Descriptive class-specific analysis
-In-house,437,clean,SwinIR-ViT + BACRS,NEU,790,5,5,0,0,Descriptive class-specific analysis
-In-house,437,clean,SwinIR-ViT + BACRS,LYM,3,627,14,0,4,Descriptive class-specific analysis
-In-house,437,clean,SwinIR-ViT + BACRS,MON,10,13,261,0,0,Descriptive class-specific analysis
-In-house,437,clean,SwinIR-ViT + BACRS,EOS,1,0,0,91,0,Descriptive class-specific analysis
-In-house,437,clean,SwinIR-ViT + BACRS,BAS,0,16,1,0,43,Descriptive class-specific analysis
+In-house,437,clean,SwinIR-ViT + BACRS,NEU,786,8,6,0,0,Descriptive class-specific analysis
+In-house,437,clean,SwinIR-ViT + BACRS,LYM,4,626,16,0,2,Descriptive class-specific analysis
+In-house,437,clean,SwinIR-ViT + BACRS,MON,7,11,265,0,1,Descriptive class-specific analysis
+In-house,437,clean,SwinIR-ViT + BACRS,EOS,0,0,0,92,0,Descriptive class-specific analysis
+In-house,437,clean,SwinIR-ViT + BACRS,BAS,0,14,0,0,46,Descriptive class-specific analysis
 In-house,437,blur,SwinIR-ViT,NEU,791,5,4,0,0,Descriptive class-specific analysis
 In-house,437,blur,SwinIR-ViT,LYM,5,628,11,0,4,Descriptive class-specific analysis
 In-house,437,blur,SwinIR-ViT,MON,10,17,256,0,1,Descriptive class-specific analysis
 In-house,437,blur,SwinIR-ViT,EOS,1,0,0,91,0,Descriptive class-specific analysis
 In-house,437,blur,SwinIR-ViT,BAS,0,19,0,0,41,Descriptive class-specific analysis
-In-house,437,blur,SwinIR-ViT + BACRS,NEU,791,5,4,0,0,Descriptive class-specific analysis
-In-house,437,blur,SwinIR-ViT + BACRS,LYM,3,630,11,0,4,Descriptive class-specific analysis
-In-house,437,blur,SwinIR-ViT + BACRS,MON,11,18,255,0,0,Descriptive class-specific analysis
-In-house,437,blur,SwinIR-ViT + BACRS,EOS,1,0,0,91,0,Descriptive class-specific analysis
-In-house,437,blur,SwinIR-ViT + BACRS,BAS,0,16,1,0,43,Descriptive class-specific analysis
+In-house,437,blur,SwinIR-ViT + BACRS,NEU,789,6,5,0,0,Descriptive class-specific analysis
+In-house,437,blur,SwinIR-ViT + BACRS,LYM,4,630,11,0,3,Descriptive class-specific analysis
+In-house,437,blur,SwinIR-ViT + BACRS,MON,10,13,260,0,1,Descriptive class-specific analysis
+In-house,437,blur,SwinIR-ViT + BACRS,EOS,0,0,0,92,0,Descriptive class-specific analysis
+In-house,437,blur,SwinIR-ViT + BACRS,BAS,0,14,0,0,46,Descriptive class-specific analysis
 In-house,20261021,clean,SwinIR-ViT,NEU,789,5,6,0,0,Descriptive class-specific analysis
 In-house,20261021,clean,SwinIR-ViT,LYM,3,627,14,0,4,Descriptive class-specific analysis
 In-house,20261021,clean,SwinIR-ViT,MON,5,16,262,0,1,Descriptive class-specific analysis

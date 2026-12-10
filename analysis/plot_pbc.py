@@ -61,8 +61,8 @@ def draw(out, num, values, formats):
     delta = num == 7
     if delta:
         palette = ["#763360", "#bd8fa9", "#faf9f8", "#75b5be", "#00546c"]
-        norm = Normalize(-2, 2)
-        ticks = [-2, -1, 0, 1, 2]
+        norm = Normalize(-3, 3)
+        ticks = [-3, -2, -1, 0, 1, 2, 3]
         legend = "Change\n(pp)"
         title = "BACRS minus standard training in percentage points"
     else:
@@ -113,7 +113,7 @@ def draw(out, num, values, formats):
     cb.outline.set_edgecolor("#78909a")
     cb.outline.set_linewidth(0.45)
     if delta:
-        cb.set_ticklabels(["\N{MINUS SIGN}2", "\N{MINUS SIGN}1", "0", "+1", "+2"])
+        cb.set_ticklabels(["\N{MINUS SIGN}3", "\N{MINUS SIGN}2", "\N{MINUS SIGN}1", "0", "+1", "+2", "+3"])
     info = f"Figure {num}. {title}. Raabin-WBC, in-house and PBC. Five paired seeds."
     for fmt in formats:
         meta = {"Title": info}
