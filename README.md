@@ -52,8 +52,10 @@ python analysis/analyze_results.py --data-dir results --section sensitivity_cont
 python analysis/analyze_results.py --data-dir results --section inhouse_control_recall
 ~~~
 
-Omit the section argument to print all result groups. To reproduce Figures 6 and 7, install Matplotlib and run the plotting script.
+Omit the section argument to print all result groups. Figures 6 and 7 use the 60 condition-specific confusion matrices in Table S5. The columns show Raabin-WBC Test-A, the in-house development split and the PBC test set. Rows show downsampling alone and downsampling with Gaussian blur. For each method and seed, the script normalizes each annotated class to 100%. Figure 6 averages the five BACRS matrices. Figure 7 averages the five within-seed differences (BACRS minus standard training) in percentage points. Both figures use the same five seeds in each panel. The script checks the class counts in Table 1 before plotting.
+
+Install Matplotlib and run the script from the repository root.
 
 ~~~sh
-python analysis/plot_pbc.py --data-dir results --output-dir figures
+python analysis/plot_pbc.py --data-dir results --output-dir figures --formats pdf svg png
 ~~~
